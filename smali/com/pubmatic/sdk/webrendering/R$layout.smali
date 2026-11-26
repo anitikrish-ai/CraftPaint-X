@@ -1,0 +1,17 @@
+###### Class com.pubmatic.sdk.webrendering.R$layout (com.pubmatic.sdk.webrendering.R$layout)
+.class public final Lcom/pubmatic/sdk/webrendering/R$layout;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static pob_custom_product_layout:I = 0x7f0d00b0
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

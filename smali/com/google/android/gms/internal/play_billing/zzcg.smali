@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.play_billing.zzcg (com.google.android.gms.internal.play_billing.zzcg)
+.class public final Lcom/google/android/gms/internal/play_billing/zzcg;
+.super Ljava/lang/Object;
+.source "SourceFile"

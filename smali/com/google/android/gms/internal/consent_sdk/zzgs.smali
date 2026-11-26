@@ -1,0 +1,7 @@
+###### Class com.google.android.gms.internal.consent_sdk.zzgs (com.google.android.gms.internal.consent_sdk.zzgs)
+.class public final Lcom/google/android/gms/internal/consent_sdk/zzgs;
+.super Lcom/google/android/gms/internal/consent_sdk/zzqj;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/consent_sdk/zzrr;

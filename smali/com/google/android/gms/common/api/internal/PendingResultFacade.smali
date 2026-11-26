@@ -1,0 +1,18 @@
+###### Class com.google.android.gms.common.api.internal.PendingResultFacade (com.google.android.gms.common.api.internal.PendingResultFacade)
+.class public abstract Lcom/google/android/gms/common/api/internal/PendingResultFacade;
+.super Lcom/google/android/gms/common/api/PendingResult;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<A::",
+        "Lcom/google/android/gms/common/api/Result;",
+        "B::",
+        "Lcom/google/android/gms/common/api/Result;",
+        ">",
+        "Lcom/google/android/gms/common/api/PendingResult<",
+        "TB;>;"
+    }
+.end annotation

@@ -1,0 +1,13 @@
+package androidx.datastore.preferences.protobuf;
+
+import defpackage.cn2;
+import defpackage.qy;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class a {
+    protected int memoizedHashCode;
+
+    public abstract int a(cn2 cn2Var);
+
+    public abstract void b(qy qyVar);
+}

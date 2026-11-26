@@ -1,0 +1,29 @@
+###### Class defpackage.tk0 (tk0)
+.class public final Ltk0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:I
+
+.field public final b:I
+
+.field public final c:Landroid/util/SparseArray;
+
+
+# direct methods
+.method public synthetic constructor <init>(IILandroid/util/SparseArray;)V
+    .registers 4
+
+    .line 1
+    iput p1, p0, Ltk0;->a:I
+
+    iput p2, p0, Ltk0;->b:I
+
+    iput-object p3, p0, Ltk0;->c:Landroid/util/SparseArray;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

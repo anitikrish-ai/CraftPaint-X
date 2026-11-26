@@ -1,0 +1,57 @@
+###### Class defpackage.y63 (y63)
+.class public final synthetic Ly63;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/facebook/GraphRequest$Callback;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lcom/facebook/bolts/TaskCompletionSource;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/facebook/bolts/TaskCompletionSource;I)V
+    .registers 3
+
+    .line 1
+    iput p2, p0, Ly63;->a:I
+
+    iput-object p1, p0, Ly63;->b:Lcom/facebook/bolts/TaskCompletionSource;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCompleted(Lcom/facebook/GraphResponse;)V
+    .registers 3
+
+    .line 1
+    iget v0, p0, Ly63;->a:I
+
+    iget-object p0, p0, Ly63;->b:Lcom/facebook/bolts/TaskCompletionSource;
+
+    packed-switch v0, :pswitch_data_10
+
+    invoke-static {p0, p1}, Lcom/facebook/gamingservices/TournamentUpdater;->a(Lcom/facebook/bolts/TaskCompletionSource;Lcom/facebook/GraphResponse;)V
+
+    return-void
+
+    :pswitch_b
+    invoke-static {p0, p1}, Lcom/facebook/gamingservices/TournamentFetcher;->a(Lcom/facebook/bolts/TaskCompletionSource;Lcom/facebook/GraphResponse;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_10
+    .packed-switch 0x0
+        :pswitch_b
+    .end packed-switch
+.end method

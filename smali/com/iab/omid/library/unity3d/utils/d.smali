@@ -1,0 +1,41 @@
+###### Class com.iab.omid.library.unity3d.utils.d (com.iab.omid.library.unity3d.utils.d)
+.class public final Lcom/iab/omid/library/unity3d/utils/d;
+.super Ljava/lang/Object;
+
+
+# direct methods
+.method public static a(Ljava/lang/String;)V
+    .registers 2
+
+    .line 1
+    sget-object v0, Lcom/iab/omid/library/unity3d/a;->a:Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_b
+
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    :cond_b
+    return-void
+.end method
+
+.method public static a(Ljava/lang/String;Ljava/lang/Exception;)V
+    .registers 2
+
+    .line 2
+    sget-object p1, Lcom/iab/omid/library/unity3d/a;->a:Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_b
+
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    :cond_b
+    return-void
+.end method

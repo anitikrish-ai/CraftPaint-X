@@ -1,0 +1,30 @@
+###### Class com.pubmatic.sdk.nativead.POBNativeAdListener (com.pubmatic.sdk.nativead.POBNativeAdListener)
+.class public interface abstract Lcom/pubmatic/sdk/nativead/POBNativeAdListener;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract onNativeAdClicked(Lcom/pubmatic/sdk/nativead/POBNativeAd;)V
+.end method
+
+.method public abstract onNativeAdClicked(Lcom/pubmatic/sdk/nativead/POBNativeAd;Ljava/lang/String;)V
+.end method
+
+.method public abstract onNativeAdClosed(Lcom/pubmatic/sdk/nativead/POBNativeAd;)V
+.end method
+
+.method public abstract onNativeAdImpression(Lcom/pubmatic/sdk/nativead/POBNativeAd;)V
+.end method
+
+.method public abstract onNativeAdLeavingApplication(Lcom/pubmatic/sdk/nativead/POBNativeAd;)V
+.end method
+
+.method public abstract onNativeAdOpened(Lcom/pubmatic/sdk/nativead/POBNativeAd;)V
+.end method
+
+.method public abstract onNativeAdRendered(Lcom/pubmatic/sdk/nativead/POBNativeAd;)V
+.end method
+
+.method public abstract onNativeAdRenderingFailed(Lcom/pubmatic/sdk/nativead/POBNativeAd;Lcom/pubmatic/sdk/common/POBError;)V
+.end method

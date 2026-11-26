@@ -1,0 +1,131 @@
+###### Class com.bykv.vk.openvk.preload.a.b.a (com.bykv.vk.openvk.preload.a.b.a)
+.class public abstract Lcom/bykv/vk/openvk/preload/a/b/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/bykv/vk/openvk/preload/a/b;Lcom/bykv/vk/openvk/preload/a/d;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lcom/bykv/vk/openvk/preload/a/b<",
+            "TT;>;",
+            "Lcom/bykv/vk/openvk/preload/a/d;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    return-void
+.end method
+
+.method public a(Lcom/bykv/vk/openvk/preload/a/b;Lcom/bykv/vk/openvk/preload/a/d;Ljava/lang/Throwable;)V
+    .registers 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lcom/bykv/vk/openvk/preload/a/b<",
+            "TT;>;",
+            "Lcom/bykv/vk/openvk/preload/a/d;",
+            "Ljava/lang/Throwable;",
+            ")V"
+        }
+    .end annotation
+
+    .line 2
+    return-void
+.end method
+
+.method public b(Lcom/bykv/vk/openvk/preload/a/b;Lcom/bykv/vk/openvk/preload/a/d;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lcom/bykv/vk/openvk/preload/a/b<",
+            "TT;>;",
+            "Lcom/bykv/vk/openvk/preload/a/d;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    return-void
+.end method
+
+.method public b(Lcom/bykv/vk/openvk/preload/a/b;Lcom/bykv/vk/openvk/preload/a/d;Ljava/lang/Throwable;)V
+    .registers 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lcom/bykv/vk/openvk/preload/a/b<",
+            "TT;>;",
+            "Lcom/bykv/vk/openvk/preload/a/d;",
+            "Ljava/lang/Throwable;",
+            ")V"
+        }
+    .end annotation
+
+    .line 2
+    return-void
+.end method
+
+.method public c(Lcom/bykv/vk/openvk/preload/a/b;Lcom/bykv/vk/openvk/preload/a/d;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lcom/bykv/vk/openvk/preload/a/b<",
+            "TT;>;",
+            "Lcom/bykv/vk/openvk/preload/a/d;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    return-void
+.end method
+
+.method public c(Lcom/bykv/vk/openvk/preload/a/b;Lcom/bykv/vk/openvk/preload/a/d;Ljava/lang/Throwable;)V
+    .registers 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lcom/bykv/vk/openvk/preload/a/b<",
+            "TT;>;",
+            "Lcom/bykv/vk/openvk/preload/a/d;",
+            "Ljava/lang/Throwable;",
+            ")V"
+        }
+    .end annotation
+
+    .line 2
+    return-void
+.end method

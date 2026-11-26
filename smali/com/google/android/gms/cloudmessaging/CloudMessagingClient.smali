@@ -1,0 +1,18 @@
+###### Class com.google.android.gms.cloudmessaging.CloudMessagingClient (com.google.android.gms.cloudmessaging.CloudMessagingClient)
+.class public interface abstract Lcom/google/android/gms/cloudmessaging/CloudMessagingClient;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/common/api/HasApiKey;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/google/android/gms/common/api/HasApiKey<",
+        "Lcom/google/android/gms/common/api/Api$ApiOptions$NoOptions;",
+        ">;"
+    }
+.end annotation

@@ -1,0 +1,20 @@
+package com.google.android.gms.internal.ads;
+
+import android.content.Context;
+import android.os.IBinder;
+import com.google.android.gms.ads.internal.client.hsdp.IHsdpDeepLinkServiceWrapper;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzdct {
+    public IHsdpDeepLinkServiceWrapper a;
+
+    public final synchronized IHsdpDeepLinkServiceWrapper a(Context context) {
+        IHsdpDeepLinkServiceWrapper iHsdpDeepLinkServiceWrapper = this.a;
+        if (iHsdpDeepLinkServiceWrapper != null) {
+            return iHsdpDeepLinkServiceWrapper;
+        }
+        IHsdpDeepLinkServiceWrapper iHsdpDeepLinkServiceWrapperAsInterface = IHsdpDeepLinkServiceWrapper.Stub.asInterface((IBinder) context.getApplicationContext().getClassLoader().loadClass("com.google.android.gms.ads.internal.client.hsdp.HsdpDeepLinkServiceWrapper").getConstructor(null).newInstance(null));
+        this.a = iHsdpDeepLinkServiceWrapperAsInterface;
+        return iHsdpDeepLinkServiceWrapperAsInterface;
+    }
+}

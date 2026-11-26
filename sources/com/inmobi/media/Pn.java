@@ -1,0 +1,26 @@
+package com.inmobi.media;
+
+import androidx.recyclerview.widget.LinearLayoutManager;
+import defpackage.e50;
+import defpackage.of2;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class Pn extends e50 {
+    public of2 a;
+    public /* synthetic */ Object b;
+    public final /* synthetic */ Rn c;
+    public int d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public Pn(Rn rn, e50 e50Var) {
+        super(e50Var);
+        this.c = rn;
+    }
+
+    @Override // defpackage.qm
+    public final Object invokeSuspend(Object obj) {
+        this.b = obj;
+        this.d |= LinearLayoutManager.INVALID_OFFSET;
+        return Rn.c(this.c, null, this);
+    }
+}

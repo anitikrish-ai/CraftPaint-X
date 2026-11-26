@@ -1,0 +1,9 @@
+###### Class com.google.android.gms.internal.measurement.zzagw (com.google.android.gms.internal.measurement.zzagw)
+.class public interface abstract Lcom/google/android/gms/internal/measurement/zzagw;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract zza()J
+.end method

@@ -1,0 +1,16 @@
+###### Class defpackage.dg3 (dg3)
+.class public final Ldg3;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public a:F
+
+.field public b:F
+
+.field public c:Z
+
+.field public d:Z
+
+.field public e:F

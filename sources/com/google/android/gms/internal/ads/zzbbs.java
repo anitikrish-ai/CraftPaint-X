@@ -1,0 +1,19 @@
+package com.google.android.gms.internal.ads;
+
+import java.util.HashMap;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzbbs extends zzbag {
+    public Long a;
+    public Long b;
+    public Long c;
+
+    @Override // com.google.android.gms.internal.ads.zzbag
+    public final HashMap a() {
+        HashMap map = new HashMap();
+        map.put(0, this.a);
+        map.put(1, this.b);
+        map.put(2, this.c);
+        return map;
+    }
+}

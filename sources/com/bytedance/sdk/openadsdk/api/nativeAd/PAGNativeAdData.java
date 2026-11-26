@@ -1,0 +1,29 @@
+package com.bytedance.sdk.openadsdk.api.nativeAd;
+
+import android.view.View;
+
+/* JADX INFO: loaded from: classes3.dex */
+public interface PAGNativeAdData {
+
+    /* JADX INFO: loaded from: classes.dex */
+    public enum PAGNativeMediaType {
+        PAGNativeMediaTypeImage,
+        PAGNativeMediaTypeVideo
+    }
+
+    View getAdChoicesView();
+
+    View getAdLogoView();
+
+    String getButtonText();
+
+    String getDescription();
+
+    PAGImageItem getIcon();
+
+    PAGNativeMediaType getMediaType();
+
+    PAGMediaView getMediaView();
+
+    String getTitle();
+}

@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.play_billing.zzki (com.google.android.gms.internal.play_billing.zzki)
+.class public final synthetic Lcom/google/android/gms/internal/play_billing/zzki;
+.super Ljava/lang/Object;
+.source "SourceFile"

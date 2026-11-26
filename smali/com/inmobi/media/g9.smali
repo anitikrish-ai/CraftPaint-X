@@ -1,0 +1,13 @@
+###### Class com.inmobi.media.InterfaceC0397g9 (com.inmobi.media.g9)
+.class public interface abstract annotation Lcom/inmobi/media/g9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/annotation/Annotation;
+
+
+# annotations
+.annotation runtime Ljava/lang/annotation/Retention;
+    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
+.end annotation

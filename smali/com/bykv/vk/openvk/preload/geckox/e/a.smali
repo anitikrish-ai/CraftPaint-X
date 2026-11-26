@@ -1,0 +1,1126 @@
+###### Class com.bykv.vk.openvk.preload.geckox.e.a (com.bykv.vk.openvk.preload.geckox.e.a)
+.class final Lcom/bykv/vk/openvk/preload/geckox/e/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field private a:Ljava/lang/String;
+
+.field private b:Ljava/lang/String;
+
+.field private volatile c:Ljava/io/File;
+
+.field private volatile d:Ljava/lang/Long;
+
+.field private volatile e:Lcom/bykv/vk/openvk/preload/geckox/e/a/a;
+
+.field private f:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 5
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 5
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object v0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 11
+    .line 12
+    iput-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->a:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    iput-object p2, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->b:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method private static a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .registers 2
+
+    .line 18
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result p0
+
+    add-int/lit8 p0, p0, 0x1
+
+    invoke-virtual {p1, p0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private declared-synchronized d(Ljava/lang/String;)Lcom/bykv/vk/openvk/preload/geckox/e/a/a;
+    .registers 5
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_1
+    iget-object v0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->e:Lcom/bykv/vk/openvk/preload/geckox/e/a/a;
+
+    .line 3
+    .line 4
+    if-eqz v0, :cond_b
+
+    .line 5
+    .line 6
+    iget-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->e:Lcom/bykv/vk/openvk/preload/geckox/e/a/a;
+    :try_end_7
+    .catchall {:try_start_1 .. :try_end_7} :catchall_9
+
+    .line 7
+    .line 8
+    monitor-exit p0
+
+    .line 9
+    return-object p1
+
+    .line 10
+    :catchall_9
+    move-exception p1
+
+    .line 11
+    goto :goto_72
+
+    .line 12
+    :cond_b
+    :try_start_b
+    invoke-direct {p0, p1}, Lcom/bykv/vk/openvk/preload/geckox/e/a;->e(Ljava/lang/String;)Ljava/io/File;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    if-eqz v0, :cond_62
+
+    .line 17
+    .line 18
+    new-instance p1, Ljava/io/File;
+
+    .line 19
+    .line 20
+    const-string v1, "res.macv"
+
+    .line 21
+    .line 22
+    invoke-direct {p1, v0, v1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    new-instance v1, Ljava/io/File;
+
+    .line 26
+    .line 27
+    const-string v2, "res"
+
+    .line 28
+    .line 29
+    invoke-direct {v1, v0, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v1}, Ljava/io/File;->exists()Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v2
+
+    .line 36
+    if-eqz v2, :cond_33
+
+    .line 37
+    .line 38
+    invoke-virtual {v1}, Ljava/io/File;->isDirectory()Z
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v1
+
+    .line 42
+    if-eqz v1, :cond_33
+
+    .line 43
+    .line 44
+    new-instance p1, Lcom/bykv/vk/openvk/preload/geckox/e/a/c;
+
+    .line 45
+    .line 46
+    invoke-direct {p1, v0}, Lcom/bykv/vk/openvk/preload/geckox/e/a/c;-><init>(Ljava/io/File;)V
+
+    .line 47
+    .line 48
+    .line 49
+    iput-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->e:Lcom/bykv/vk/openvk/preload/geckox/e/a/a;
+
+    .line 50
+    .line 51
+    goto :goto_46
+
+    .line 52
+    :cond_33
+    invoke-virtual {p1}, Ljava/io/File;->exists()Z
+
+    .line 53
+    .line 54
+    .line 55
+    move-result v1
+
+    .line 56
+    if-eqz v1, :cond_4a
+
+    .line 57
+    .line 58
+    invoke-virtual {p1}, Ljava/io/File;->isFile()Z
+
+    .line 59
+    .line 60
+    .line 61
+    move-result p1
+
+    .line 62
+    if-eqz p1, :cond_4a
+
+    .line 63
+    .line 64
+    new-instance p1, Lcom/bykv/vk/openvk/preload/geckox/e/a/b;
+
+    .line 65
+    .line 66
+    invoke-direct {p1, v0}, Lcom/bykv/vk/openvk/preload/geckox/e/a/b;-><init>(Ljava/io/File;)V
+
+    .line 67
+    .line 68
+    .line 69
+    iput-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->e:Lcom/bykv/vk/openvk/preload/geckox/e/a/a;
+
+    .line 70
+    .line 71
+    :goto_46
+    iget-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->e:Lcom/bykv/vk/openvk/preload/geckox/e/a/a;
+    :try_end_48
+    .catchall {:try_start_b .. :try_end_48} :catchall_9
+
+    .line 72
+    .line 73
+    monitor-exit p0
+
+    .line 74
+    return-object p1
+
+    .line 75
+    :cond_4a
+    :try_start_4a
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    .line 76
+    .line 77
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 78
+    .line 79
+    const-string v2, "can not find res, dir:"
+
+    .line 80
+    .line 81
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 82
+    .line 83
+    .line 84
+    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object v0
+
+    .line 88
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 89
+    .line 90
+    .line 91
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object v0
+
+    .line 95
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 96
+    .line 97
+    .line 98
+    throw p1
+
+    .line 99
+    :cond_62
+    new-instance v0, Ljava/io/FileNotFoundException;
+
+    .line 100
+    .line 101
+    const-string v1, "channel no exist\uff0cchannel:"
+
+    .line 102
+    .line 103
+    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object p1
+
+    .line 107
+    invoke-virtual {v1, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-object p1
+
+    .line 111
+    invoke-direct {v0, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    .line 112
+    .line 113
+    .line 114
+    throw v0
+
+    .line 115
+    :goto_72
+    monitor-exit p0
+    :try_end_73
+    .catchall {:try_start_4a .. :try_end_73} :catchall_9
+
+    .line 116
+    throw p1
+.end method
+
+.method private declared-synchronized e(Ljava/lang/String;)Ljava/io/File;
+    .registers 9
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_1
+    iget-object v0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->c:Ljava/io/File;
+
+    .line 3
+    .line 4
+    if-eqz v0, :cond_c
+
+    .line 5
+    .line 6
+    iget-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->c:Ljava/io/File;
+    :try_end_7
+    .catchall {:try_start_1 .. :try_end_7} :catchall_9
+
+    .line 7
+    .line 8
+    monitor-exit p0
+
+    .line 9
+    return-object p1
+
+    .line 10
+    :catchall_9
+    move-exception p1
+
+    .line 11
+    goto/16 :goto_a2
+
+    .line 12
+    .line 13
+    :cond_c
+    :try_start_c
+    iget-object v0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d:Ljava/lang/Long;
+
+    .line 14
+    .line 15
+    const/4 v1, 0x0
+
+    .line 16
+    const-wide/16 v2, -0x1
+
+    .line 17
+    .line 18
+    if-eqz v0, :cond_1f
+
+    .line 19
+    .line 20
+    iget-object v0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d:Ljava/lang/Long;
+
+    .line 21
+    .line 22
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-wide v4
+    :try_end_19
+    .catchall {:try_start_c .. :try_end_19} :catchall_9
+
+    .line 26
+    cmp-long v0, v4, v2
+
+    .line 27
+    .line 28
+    if-nez v0, :cond_1f
+
+    .line 29
+    .line 30
+    monitor-exit p0
+
+    .line 31
+    return-object v1
+
+    .line 32
+    :cond_1f
+    :try_start_1f
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 33
+    .line 34
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 35
+    .line 36
+    .line 37
+    iget-object v4, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->a:Ljava/lang/String;
+
+    .line 38
+    .line 39
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 40
+    .line 41
+    .line 42
+    sget-object v4, Ljava/io/File;->separator:Ljava/lang/String;
+
+    .line 43
+    .line 44
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 45
+    .line 46
+    .line 47
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    .line 53
+    const-string v5, "select.lock"
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v0
+
+    .line 62
+    invoke-static {v0}, Lcom/bykv/vk/openvk/preload/geckox/f/b;->a(Ljava/lang/String;)Lcom/bykv/vk/openvk/preload/geckox/f/b;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object v0
+    :try_end_41
+    .catchall {:try_start_1f .. :try_end_41} :catchall_9
+
+    .line 66
+    :try_start_41
+    iget-object v5, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d:Ljava/lang/Long;
+
+    .line 67
+    .line 68
+    if-nez v5, :cond_55
+
+    .line 69
+    .line 70
+    new-instance v5, Ljava/io/File;
+
+    .line 71
+    .line 72
+    iget-object v6, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->a:Ljava/lang/String;
+
+    .line 73
+    .line 74
+    invoke-direct {v5, v6, p1}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 75
+    .line 76
+    .line 77
+    invoke-static {v5}, Lcom/bykv/vk/openvk/preload/geckox/utils/g;->a(Ljava/io/File;)Ljava/lang/Long;
+
+    .line 78
+    .line 79
+    .line 80
+    move-result-object v5
+
+    .line 81
+    iput-object v5, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d:Ljava/lang/Long;
+
+    .line 82
+    .line 83
+    goto :goto_55
+
+    .line 84
+    :catchall_53
+    move-exception p1
+
+    .line 85
+    goto :goto_9e
+
+    .line 86
+    :cond_55
+    :goto_55
+    iget-object v5, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d:Ljava/lang/Long;
+
+    .line 87
+    .line 88
+    if-nez v5, :cond_64
+
+    .line 89
+    .line 90
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object p1
+
+    .line 94
+    iput-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d:Ljava/lang/Long;
+    :try_end_5f
+    .catchall {:try_start_41 .. :try_end_5f} :catchall_53
+
+    .line 95
+    .line 96
+    :try_start_5f
+    invoke-virtual {v0}, Lcom/bykv/vk/openvk/preload/geckox/f/b;->a()V
+    :try_end_62
+    .catchall {:try_start_5f .. :try_end_62} :catchall_9
+
+    .line 97
+    .line 98
+    .line 99
+    monitor-exit p0
+
+    .line 100
+    return-object v1
+
+    .line 101
+    :cond_64
+    :try_start_64
+    new-instance v1, Ljava/io/File;
+
+    .line 102
+    .line 103
+    iget-object v2, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->a:Ljava/lang/String;
+
+    .line 104
+    .line 105
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    .line 106
+    .line 107
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 108
+    .line 109
+    .line 110
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 111
+    .line 112
+    .line 113
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 114
+    .line 115
+    .line 116
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 117
+    .line 118
+    .line 119
+    iget-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d:Ljava/lang/Long;
+
+    .line 120
+    .line 121
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 122
+    .line 123
+    .line 124
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 125
+    .line 126
+    .line 127
+    const-string p1, "using.lock"
+
+    .line 128
+    .line 129
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 130
+    .line 131
+    .line 132
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 133
+    .line 134
+    .line 135
+    move-result-object p1
+
+    .line 136
+    invoke-direct {v1, v2, p1}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 137
+    .line 138
+    .line 139
+    invoke-virtual {v1}, Ljava/io/File;->getParentFile()Ljava/io/File;
+
+    .line 140
+    .line 141
+    .line 142
+    move-result-object p1
+
+    .line 143
+    iput-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->c:Ljava/io/File;
+
+    .line 144
+    .line 145
+    invoke-virtual {v1}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    .line 146
+    .line 147
+    .line 148
+    move-result-object p1
+
+    .line 149
+    invoke-static {p1}, Lcom/bykv/vk/openvk/preload/geckox/f/c;->a(Ljava/lang/String;)V
+
+    .line 150
+    .line 151
+    .line 152
+    iget-object p1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->c:Ljava/io/File;
+    :try_end_99
+    .catchall {:try_start_64 .. :try_end_99} :catchall_53
+
+    .line 153
+    .line 154
+    :try_start_99
+    invoke-virtual {v0}, Lcom/bykv/vk/openvk/preload/geckox/f/b;->a()V
+    :try_end_9c
+    .catchall {:try_start_99 .. :try_end_9c} :catchall_9
+
+    .line 155
+    .line 156
+    .line 157
+    monitor-exit p0
+
+    .line 158
+    return-object p1
+
+    .line 159
+    :goto_9e
+    :try_start_9e
+    invoke-virtual {v0}, Lcom/bykv/vk/openvk/preload/geckox/f/b;->a()V
+
+    .line 160
+    .line 161
+    .line 162
+    throw p1
+
+    .line 163
+    :goto_a2
+    monitor-exit p0
+    :try_end_a3
+    .catchall {:try_start_9e .. :try_end_a3} :catchall_9
+
+    .line 164
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/String;)Ljava/io/InputStream;
+    .registers 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->b:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, v0}, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d(Ljava/lang/String;)Lcom/bykv/vk/openvk/preload/geckox/e/a/a;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget-object p0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->b:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-static {p0, p1}, Lcom/bykv/vk/openvk/preload/geckox/e/a;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    invoke-virtual {v0, p0}, Lcom/bykv/vk/openvk/preload/geckox/e/a/a;->a(Ljava/lang/String;)Ljava/io/InputStream;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+.end method
+
+.method public final a()Ljava/lang/Long;
+    .registers 1
+
+    .line 19
+    iget-object p0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d:Ljava/lang/Long;
+
+    return-object p0
+.end method
+
+.method public final b()Ljava/lang/String;
+    .registers 1
+
+    .line 18
+    iget-object p0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->b:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final b(Ljava/lang/String;)Z
+    .registers 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->b:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, v0}, Lcom/bykv/vk/openvk/preload/geckox/e/a;->d(Ljava/lang/String;)Lcom/bykv/vk/openvk/preload/geckox/e/a/a;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget-object p0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->b:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-static {p0, p1}, Lcom/bykv/vk/openvk/preload/geckox/e/a;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    invoke-virtual {v0, p0}, Lcom/bykv/vk/openvk/preload/geckox/e/a/a;->b(Ljava/lang/String;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p0
+
+    .line 17
+    return p0
+.end method
+
+.method public final c(Ljava/lang/String;)I
+    .registers 3
+
+    .line 129
+    :try_start_0
+    invoke-direct {p0, p1}, Lcom/bykv/vk/openvk/preload/geckox/e/a;->e(Ljava/lang/String;)Ljava/io/File;
+
+    move-result-object p0
+
+    .line 130
+    new-instance p1, Ljava/io/File;
+
+    const-string v0, "res"
+
+    invoke-direct {p1, p0, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 131
+    invoke-virtual {p1}, Ljava/io/File;->exists()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_25
+
+    invoke-virtual {p1}, Ljava/io/File;->isDirectory()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_25
+
+    .line 132
+    invoke-virtual {p1}, Ljava/io/File;->listFiles()[Ljava/io/File;
+
+    move-result-object p0
+
+    array-length p0, p0
+    :try_end_1c
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_1c} :catch_21
+
+    if-lez p0, :cond_25
+
+    add-int/lit8 p0, p0, -0x1
+
+    return p0
+
+    :catch_21
+    move-exception p0
+
+    .line 133
+    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    :cond_25
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final c()V
+    .registers 5
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->getAndSet(Z)Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result v0
+
+    .line 8
+    if-eqz v0, :cond_a
+
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_a
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iget-object v1, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->a:Ljava/lang/String;
+
+    .line 17
+    .line 18
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 19
+    .line 20
+    .line 21
+    sget-object v1, Ljava/io/File;->separator:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object v2, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->b:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 32
+    .line 33
+    .line 34
+    const-string v2, "select.lock"
+
+    .line 35
+    .line 36
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
+
+    .line 43
+    invoke-static {v0}, Lcom/bykv/vk/openvk/preload/geckox/f/b;->a(Ljava/lang/String;)Lcom/bykv/vk/openvk/preload/geckox/f/b;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v0
+
+    .line 47
+    const-string v2, "channel version loader clean"
+
+    .line 48
+    .line 49
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v2
+
+    .line 53
+    const-string v3, "gecko-file-lock"
+
+    .line 54
+    .line 55
+    invoke-static {v3, v2}, Lcom/bykv/vk/openvk/preload/geckox/logger/GeckoLogger;->d(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 56
+    .line 57
+    .line 58
+    :try_start_39
+    iget-object v2, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->c:Ljava/io/File;
+    :try_end_3b
+    .catchall {:try_start_39 .. :try_end_3b} :catchall_7b
+
+    .line 59
+    .line 60
+    if-nez v2, :cond_41
+
+    .line 61
+    .line 62
+    invoke-virtual {v0}, Lcom/bykv/vk/openvk/preload/geckox/f/b;->a()V
+
+    .line 63
+    .line 64
+    .line 65
+    return-void
+
+    .line 66
+    :cond_41
+    :try_start_41
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 67
+    .line 68
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 69
+    .line 70
+    .line 71
+    iget-object v3, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->c:Ljava/io/File;
+
+    .line 72
+    .line 73
+    invoke-virtual {v3}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v3
+
+    .line 77
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 78
+    .line 79
+    .line 80
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 81
+    .line 82
+    .line 83
+    const-string v3, "using.lock"
+
+    .line 84
+    .line 85
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 86
+    .line 87
+    .line 88
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object v2
+
+    .line 92
+    invoke-static {v2}, Lcom/bykv/vk/openvk/preload/geckox/f/c;->b(Ljava/lang/String;)V
+    :try_end_5e
+    .catchall {:try_start_41 .. :try_end_5e} :catchall_7b
+
+    .line 93
+    .line 94
+    .line 95
+    invoke-virtual {v0}, Lcom/bykv/vk/openvk/preload/geckox/f/b;->a()V
+
+    .line 96
+    .line 97
+    .line 98
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 99
+    .line 100
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 101
+    .line 102
+    .line 103
+    iget-object v2, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->a:Ljava/lang/String;
+
+    .line 104
+    .line 105
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 106
+    .line 107
+    .line 108
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 109
+    .line 110
+    .line 111
+    iget-object p0, p0, Lcom/bykv/vk/openvk/preload/geckox/e/a;->b:Ljava/lang/String;
+
+    .line 112
+    .line 113
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 114
+    .line 115
+    .line 116
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-object p0
+
+    .line 120
+    invoke-static {p0}, Lcom/bykv/vk/openvk/preload/geckox/a/c;->a(Ljava/lang/String;)V
+
+    .line 121
+    .line 122
+    .line 123
+    return-void
+
+    .line 124
+    :catchall_7b
+    move-exception p0
+
+    .line 125
+    invoke-virtual {v0}, Lcom/bykv/vk/openvk/preload/geckox/f/b;->a()V
+
+    .line 126
+    .line 127
+    .line 128
+    throw p0
+.end method

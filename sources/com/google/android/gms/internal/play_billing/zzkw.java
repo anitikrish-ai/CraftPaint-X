@@ -1,0 +1,81 @@
+package com.google.android.gms.internal.play_billing;
+
+import defpackage.u15;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzkw extends zzgp implements zzhs {
+    private static final zzkw zzb;
+    private int zzd;
+    private int zze = 0;
+    private Object zzf;
+    private zzkg zzg;
+    private zzkj zzh;
+
+    static {
+        zzkw zzkwVar = new zzkw();
+        zzb = zzkwVar;
+        zzgp.e(zzkw.class, zzkwVar);
+    }
+
+    public static /* synthetic */ void r(zzkw zzkwVar, zzlg zzlgVar) {
+        zzkwVar.zzf = zzlgVar;
+        zzkwVar.zze = 8;
+    }
+
+    public static /* synthetic */ void s(zzkw zzkwVar, zzlk zzlkVar) {
+        zzkwVar.zzf = zzlkVar;
+        zzkwVar.zze = 4;
+    }
+
+    public static zzku t() {
+        return (zzku) zzb.k();
+    }
+
+    public static /* synthetic */ void u(zzkw zzkwVar, zzjl zzjlVar) {
+        zzkwVar.zzf = zzjlVar;
+        zzkwVar.zze = 2;
+    }
+
+    public static /* synthetic */ void v(zzkw zzkwVar, zzjp zzjpVar) {
+        zzkwVar.zzf = zzjpVar;
+        zzkwVar.zze = 3;
+    }
+
+    public static /* synthetic */ void w(zzkw zzkwVar, zzjx zzjxVar) {
+        zzjxVar.getClass();
+        zzkwVar.zzf = zzjxVar;
+        zzkwVar.zze = 7;
+    }
+
+    public static /* synthetic */ void x(zzkw zzkwVar, zzkd zzkdVar) {
+        zzkwVar.zzf = zzkdVar;
+        zzkwVar.zze = 5;
+    }
+
+    public static /* synthetic */ void y(zzkw zzkwVar, zzkg zzkgVar) {
+        zzkgVar.getClass();
+        zzkwVar.zzg = zzkgVar;
+        zzkwVar.zzd |= 1;
+    }
+
+    @Override // com.google.android.gms.internal.play_billing.zzgp
+    public final Object i(int i) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
+        }
+        if (i2 == 2) {
+            return new u15(zzb, "\u0004\b\u0001\u0001\u0001\b\b\u0000\u0000\u0000\u0001ဉ\u0000\u0002<\u0000\u0003<\u0000\u0004<\u0000\u0005<\u0000\u0006ဉ\u0001\u0007<\u0000\b<\u0000", new Object[]{"zzf", "zze", "zzd", "zzg", zzjl.class, zzjp.class, zzlk.class, zzkd.class, "zzh", zzjx.class, zzlg.class});
+        }
+        if (i2 == 3) {
+            return new zzkw();
+        }
+        if (i2 == 4) {
+            return new zzku(zzb);
+        }
+        if (i2 == 5) {
+            return zzb;
+        }
+        throw null;
+    }
+}

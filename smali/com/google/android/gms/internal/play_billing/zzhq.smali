@@ -1,0 +1,8 @@
+###### Class com.google.android.gms.internal.play_billing.zzhq (com.google.android.gms.internal.play_billing.zzhq)
+.class public interface abstract Lcom/google/android/gms/internal/play_billing/zzhq;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Cloneable;
+.implements Lcom/google/android/gms/internal/play_billing/zzhs;

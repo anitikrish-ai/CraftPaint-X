@@ -1,0 +1,12 @@
+###### Class com.google.android.gms.ads.mediation.customevent.CustomEventInterstitialListener (com.google.android.gms.ads.mediation.customevent.CustomEventInterstitialListener)
+.class public interface abstract Lcom/google/android/gms/ads/mediation/customevent/CustomEventInterstitialListener;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/ads/mediation/customevent/CustomEventListener;
+
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation

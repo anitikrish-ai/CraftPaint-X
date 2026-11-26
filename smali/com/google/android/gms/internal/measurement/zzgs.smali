@@ -1,0 +1,7 @@
+###### Class com.google.android.gms.internal.measurement.zzgs (com.google.android.gms.internal.measurement.zzgs)
+.class public final Lcom/google/android/gms/internal/measurement/zzgs;
+.super Lcom/google/android/gms/internal/measurement/zzadp;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/measurement/zzafd;

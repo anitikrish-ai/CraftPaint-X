@@ -1,0 +1,7 @@
+###### Class com.google.android.gms.internal.ads.zzinw (com.google.android.gms.internal.ads.zzinw)
+.class public final Lcom/google/android/gms/internal/ads/zzinw;
+.super Lcom/google/android/gms/internal/ads/zzigw;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zziij;

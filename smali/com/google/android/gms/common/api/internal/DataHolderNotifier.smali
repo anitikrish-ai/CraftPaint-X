@@ -1,0 +1,22 @@
+###### Class com.google.android.gms.common.api.internal.DataHolderNotifier (com.google.android.gms.common.api.internal.DataHolderNotifier)
+.class public abstract Lcom/google/android/gms/common/api/internal/DataHolderNotifier;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/common/api/internal/ListenerHolder$Notifier;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<",
+        "L:Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lcom/google/android/gms/common/api/internal/ListenerHolder$Notifier<",
+        "T",
+        "L;",
+        ">;"
+    }
+.end annotation

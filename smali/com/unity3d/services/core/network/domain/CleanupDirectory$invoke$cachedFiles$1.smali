@@ -1,0 +1,116 @@
+###### Class com.unity3d.services.core.network.domain.CleanupDirectory$invoke$cachedFiles$1 (com.unity3d.services.core.network.domain.CleanupDirectory$invoke$cachedFiles$1)
+.class final synthetic Lcom/unity3d/services/core/network/domain/CleanupDirectory$invoke$cachedFiles$1;
+.super Lm21;
+.source "SourceFile"
+
+# interfaces
+.implements Ll11;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/unity3d/services/core/network/domain/CleanupDirectory;->invoke(Ljava/io/File;IJ)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1001
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lm21;",
+        "Ll11;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/unity3d/services/core/network/domain/CleanupDirectory$invoke$cachedFiles$1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lcom/unity3d/services/core/network/domain/CleanupDirectory$invoke$cachedFiles$1;
+
+    invoke-direct {v0}, Lcom/unity3d/services/core/network/domain/CleanupDirectory$invoke$cachedFiles$1;-><init>()V
+
+    sput-object v0, Lcom/unity3d/services/core/network/domain/CleanupDirectory$invoke$cachedFiles$1;->INSTANCE:Lcom/unity3d/services/core/network/domain/CleanupDirectory$invoke$cachedFiles$1;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 7
+
+    const-string v4, "isFile()Z"
+
+    const/4 v5, 0x0
+
+    const/4 v1, 0x1
+
+    const-class v2, Ljava/io/File;
+
+    const-string v3, "isFile"
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v5}, Lm21;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/io/File;)Ljava/lang/Boolean;
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Ljava/io/File;->isFile()Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
+
+    .line 8
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    .line 13
+    check-cast p1, Ljava/io/File;
+
+    invoke-virtual {p0, p1}, Lcom/unity3d/services/core/network/domain/CleanupDirectory$invoke$cachedFiles$1;->invoke(Ljava/io/File;)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
+.end method

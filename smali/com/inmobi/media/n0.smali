@@ -1,0 +1,53 @@
+###### Class com.inmobi.media.C0583n0 (com.inmobi.media.n0)
+.class public final Lcom/inmobi/media/n0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Lc60;
+
+.field public final b:Lcom/inmobi/media/r1;
+
+.field public final c:Lcom/inmobi/media/d0;
+
+
+# direct methods
+.method public constructor <init>(Lc60;Lcom/inmobi/media/r1;Lcom/inmobi/media/d0;)V
+    .registers 4
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    iput-object p1, p0, Lcom/inmobi/media/n0;->a:Lc60;
+
+    .line 14
+    .line 15
+    iput-object p2, p0, Lcom/inmobi/media/n0;->b:Lcom/inmobi/media/r1;
+
+    .line 16
+    .line 17
+    iput-object p3, p0, Lcom/inmobi/media/n0;->c:Lcom/inmobi/media/d0;
+
+    .line 18
+    .line 19
+    return-void
+.end method

@@ -1,0 +1,46 @@
+###### Class com.google.android.gms.internal.ads.zzbbr (com.google.android.gms.internal.ads.zzbbr)
+.class public final Lcom/google/android/gms/internal/ads/zzbbr;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Lb05;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Ljava/util/concurrent/Executor;)V
+    .registers 5
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lcb1;
+
+    .line 5
+    .line 6
+    const/4 v1, 0x2
+
+    .line 7
+    invoke-direct {v0, p1, v1}, Lcb1;-><init>(Ljava/lang/Object;I)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {v0, p2}, Lcom/google/android/gms/internal/ads/zzheh;->c(Ljava/util/concurrent/Callable;Ljava/util/concurrent/Executor;)Lb05;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzbbr;->a:Lb05;
+
+    .line 15
+    .line 16
+    return-void
+.end method

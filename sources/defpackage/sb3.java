@@ -1,0 +1,26 @@
+package defpackage;
+
+import com.google.gson.JsonSyntaxException;
+import java.io.IOException;
+
+/* JADX INFO: loaded from: classes3.dex */
+public class sb3 extends qa3 {
+    @Override // defpackage.qa3
+    public final Object a(gi1 gi1Var) throws IOException {
+        if (gi1Var.I() == 9) {
+            gi1Var.C();
+            return null;
+        }
+        try {
+            int iX = gi1Var.x();
+            if (iX <= 255 && iX >= -128) {
+                return Byte.valueOf((byte) iX);
+            }
+            StringBuilder sbO = zn0.o(iX, "Lossy conversion from ", " to byte; at path ");
+            sbO.append(gi1Var.j(true));
+            throw new JsonSyntaxException(sbO.toString());
+        } catch (NumberFormatException e) {
+            throw new JsonSyntaxException(e);
+        }
+    }
+}

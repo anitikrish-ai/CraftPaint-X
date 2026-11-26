@@ -1,0 +1,32 @@
+###### Class defpackage.pf2 (pf2)
+.class public final Lpf2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# instance fields
+.field public a:D
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    .line 1
+    iget-wide v0, p0, Lpf2;->a:D
+
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, Ljava/lang/String;->valueOf(D)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method

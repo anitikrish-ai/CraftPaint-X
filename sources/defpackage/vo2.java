@@ -1,0 +1,138 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class vo2 extends lb5 {
+    public int A;
+    public boolean B;
+    public int C;
+    public long D;
+    public boolean E;
+    public boolean F;
+    public boolean G;
+    public boolean H;
+    public boolean I;
+    public boolean J;
+    public int K;
+    public int L;
+    public boolean M;
+    public int N;
+    public int O;
+    public int P;
+    public boolean Q;
+    public boolean R;
+    public boolean S;
+    public int T;
+    public int U;
+    public int V;
+    public int W;
+    public int[] X;
+    public ze3 Y;
+    public g62 Z;
+    public int a0;
+    public int q;
+    public boolean r;
+    public boolean s;
+    public boolean t;
+    public yw u;
+    public int v;
+    public int w;
+    public int x;
+    public int y;
+    public int z;
+
+    public static i51 L(y93 y93Var) {
+        i51 i51Var = new i51();
+        i51Var.a = y93Var.i("SPS: cpb_cnt_minus1");
+        i51Var.b = (int) y93Var.g(4, "HRD: bit_rate_scale");
+        i51Var.c = (int) y93Var.g(4, "HRD: cpb_size_scale");
+        int i = i51Var.a + 1;
+        i51Var.d = new int[i];
+        i51Var.e = new int[i];
+        i51Var.f = new boolean[i];
+        for (int i2 = 0; i2 <= i51Var.a; i2++) {
+            i51Var.d[i2] = y93Var.i("HRD: bit_rate_value_minus1");
+            i51Var.e[i2] = y93Var.i("HRD: cpb_size_value_minus1");
+            i51Var.f[i2] = y93Var.e("HRD: cbr_flag");
+        }
+        i51Var.g = (int) y93Var.g(5, "HRD: initial_cpb_removal_delay_length_minus1");
+        i51Var.h = (int) y93Var.g(5, "HRD: cpb_removal_delay_length_minus1");
+        i51Var.i = (int) y93Var.g(5, "HRD: dpb_output_delay_length_minus1");
+        i51Var.j = (int) y93Var.g(5, "HRD: time_offset_length");
+        return i51Var;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("SeqParameterSet{ \n        pic_order_cnt_type=");
+        sb.append(this.q);
+        sb.append(", \n        field_pic_flag=false, \n        delta_pic_order_always_zero_flag=");
+        sb.append(this.r);
+        sb.append(", \n        weighted_pred_flag=false, \n        weighted_bipred_idc=0, \n        entropy_coding_mode_flag=false, \n        mb_adaptive_frame_field_flag=");
+        sb.append(this.s);
+        sb.append(", \n        direct_8x8_inference_flag=");
+        sb.append(this.t);
+        sb.append(", \n        chroma_format_idc=");
+        sb.append(this.u);
+        sb.append(", \n        log2_max_frame_num_minus4=");
+        sb.append(this.v);
+        sb.append(", \n        log2_max_pic_order_cnt_lsb_minus4=");
+        sb.append(this.w);
+        sb.append(", \n        pic_height_in_map_units_minus1=");
+        sb.append(this.x);
+        sb.append(", \n        pic_width_in_mbs_minus1=");
+        sb.append(this.y);
+        sb.append(", \n        bit_depth_luma_minus8=");
+        sb.append(this.z);
+        sb.append(", \n        bit_depth_chroma_minus8=");
+        sb.append(this.A);
+        sb.append(", \n        qpprime_y_zero_transform_bypass_flag=");
+        sb.append(this.B);
+        sb.append(", \n        profile_idc=");
+        sb.append(this.C);
+        sb.append(", \n        constraint_set_0_flag=");
+        sb.append(this.E);
+        sb.append(", \n        constraint_set_1_flag=");
+        sb.append(this.F);
+        sb.append(", \n        constraint_set_2_flag=");
+        sb.append(this.G);
+        sb.append(", \n        constraint_set_3_flag=");
+        sb.append(this.H);
+        sb.append(", \n        constraint_set_4_flag=");
+        sb.append(this.I);
+        sb.append(", \n        constraint_set_5_flag=");
+        sb.append(this.J);
+        sb.append(", \n        level_idc=");
+        sb.append(this.K);
+        sb.append(", \n        seq_parameter_set_id=");
+        sb.append(this.L);
+        sb.append(", \n        residual_color_transform_flag=");
+        sb.append(this.M);
+        sb.append(", \n        offset_for_non_ref_pic=");
+        sb.append(this.N);
+        sb.append(", \n        offset_for_top_to_bottom_field=");
+        sb.append(this.O);
+        sb.append(", \n        num_ref_frames=");
+        sb.append(this.P);
+        sb.append(", \n        gaps_in_frame_num_value_allowed_flag=");
+        sb.append(this.Q);
+        sb.append(", \n        frame_mbs_only_flag=");
+        sb.append(this.R);
+        sb.append(", \n        frame_cropping_flag=");
+        sb.append(this.S);
+        sb.append(", \n        frame_crop_left_offset=");
+        sb.append(this.T);
+        sb.append(", \n        frame_crop_right_offset=");
+        sb.append(this.U);
+        sb.append(", \n        frame_crop_top_offset=");
+        sb.append(this.V);
+        sb.append(", \n        frame_crop_bottom_offset=");
+        sb.append(this.W);
+        sb.append(", \n        offsetForRefFrame=");
+        sb.append(this.X);
+        sb.append(", \n        vuiParams=");
+        sb.append(this.Y);
+        sb.append(", \n        scalingMatrix=");
+        sb.append(this.Z);
+        sb.append(", \n        num_ref_frames_in_pic_order_cnt_cycle=");
+        return zn0.l(sb, this.a0, '}');
+    }
+}

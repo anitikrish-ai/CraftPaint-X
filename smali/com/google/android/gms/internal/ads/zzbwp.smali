@@ -1,0 +1,20 @@
+###### Class com.google.android.gms.internal.ads.zzbwp (com.google.android.gms.internal.ads.zzbwp)
+.class public interface abstract Lcom/google/android/gms/internal/ads/zzbwp;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# virtual methods
+.method public abstract K()Lcom/google/android/gms/dynamic/IObjectWrapper;
+.end method
+
+.method public abstract z1()Z
+.end method

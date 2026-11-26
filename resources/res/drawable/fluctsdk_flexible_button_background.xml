@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <corners
+        android:topLeftRadius="@dimen/fluctsdk_rewarded_video_button_radius"
+        android:topRightRadius="@dimen/fluctsdk_rewarded_video_button_radius"
+        android:bottomLeftRadius="@dimen/fluctsdk_rewarded_video_button_radius"
+        android:bottomRightRadius="@dimen/fluctsdk_rewarded_video_button_radius"/>
+    <solid android:color="@color/fluctsdk_rewarded_video_button_background"/>
+</shape>

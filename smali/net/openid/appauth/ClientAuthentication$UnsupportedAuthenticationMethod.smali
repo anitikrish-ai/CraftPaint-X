@@ -1,0 +1,4 @@
+###### Class net.openid.appauth.ClientAuthentication$UnsupportedAuthenticationMethod (net.openid.appauth.ClientAuthentication$UnsupportedAuthenticationMethod)
+.class public Lnet/openid/appauth/ClientAuthentication$UnsupportedAuthenticationMethod;
+.super Ljava/lang/Exception;
+.source "SourceFile"

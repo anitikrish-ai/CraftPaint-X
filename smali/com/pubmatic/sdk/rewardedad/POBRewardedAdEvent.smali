@@ -1,0 +1,102 @@
+###### Class com.pubmatic.sdk.rewardedad.POBRewardedAdEvent (com.pubmatic.sdk.rewardedad.POBRewardedAdEvent)
+.class public abstract Lcom/pubmatic/sdk/rewardedad/POBRewardedAdEvent;
+.super Lcom/pubmatic/sdk/openwrap/core/POBBaseEvent;
+.source "SourceFile"
+
+
+# static fields
+.field public static final KEY_ALLOW_MULTIPLE_INSTANCES_FOR_ADUNIT_ID:Ljava/lang/String; = "AllowMultipleInstancesForAdUnit"
+
+.field public static final KEY_IDENTIFER:Ljava/lang/String; = "Identifier"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/pubmatic/sdk/openwrap/core/POBBaseEvent;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public getAdInteractionListener()Lcom/pubmatic/sdk/openwrap/core/POBRewardedAdInteractionListener;
+    .registers 1
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public abstract getAdServerConfig()Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end method
+
+.method public getAdServerRewards()Ljava/util/List;
+    .registers 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/pubmatic/sdk/openwrap/core/POBReward;",
+            ">;"
+        }
+    .end annotation
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public getRenderer(Ljava/lang/String;)Lcom/pubmatic/sdk/common/ui/POBRewardedAdRendering;
+    .registers 2
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public getSelectedReward()Lcom/pubmatic/sdk/openwrap/core/POBReward;
+    .registers 1
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public setCustomData(Ljava/util/Map;)V
+    .registers 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    return-void
+.end method
+
+.method public abstract setEventListener(Lcom/pubmatic/sdk/rewardedad/POBRewardedAdEventListener;)V
+.end method
+
+.method public show()V
+    .registers 1
+
+    return-void
+.end method

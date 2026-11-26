@@ -1,0 +1,21 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzghh implements zzipf {
+    public final zzipe a;
+    public final zzipe b;
+    public final zzipg c;
+
+    public zzghh(zzipe zzipeVar, zzipe zzipeVar2, zzipg zzipgVar) {
+        this.a = zzipeVar;
+        this.b = zzipeVar2;
+        this.c = zzipgVar;
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzipu
+    public final Object zzb() {
+        zzghg zzghgVar = ((zzgfx) this.c.a).q0() ? (zzghg) zzipe.b(this.a).zzb() : (zzghg) zzipe.b(this.b).zzb();
+        zzipn.a(zzghgVar);
+        return zzghgVar;
+    }
+}

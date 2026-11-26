@@ -1,0 +1,57 @@
+###### Class com.apm.insight.e.b (com.apm.insight.e.b)
+.class public final Lcom/apm/insight/e/b;
+.super Landroid/database/sqlite/SQLiteOpenHelper;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 5
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    const/4 v1, 0x1
+
+    .line 3
+    const-string v2, "npth_log.db"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1, v2, v0, v1}, Landroid/database/sqlite/SQLiteOpenHelper;-><init>(Landroid/content/Context;Ljava/lang/String;Landroid/database/sqlite/SQLiteDatabase$CursorFactory;I)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCreate(Landroid/database/sqlite/SQLiteDatabase;)V
+    .registers 2
+
+    .line 1
+    new-instance p0, Lcom/apm/insight/e/a/b;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Lcom/apm/insight/e/a/b;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lcom/apm/insight/e/a/a;->a(Landroid/database/sqlite/SQLiteDatabase;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final onUpgrade(Landroid/database/sqlite/SQLiteDatabase;II)V
+    .registers 4
+
+    return-void
+.end method

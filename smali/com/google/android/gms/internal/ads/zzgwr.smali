@@ -1,0 +1,20 @@
+###### Class com.google.android.gms.internal.ads.zzgwr (com.google.android.gms.internal.ads.zzgwr)
+.class public interface abstract Lcom/google/android/gms/internal/ads/zzgwr;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract zza()Ljava/lang/Object;
+.end method

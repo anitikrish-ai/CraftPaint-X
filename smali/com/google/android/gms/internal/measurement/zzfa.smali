@@ -1,0 +1,7 @@
+###### Class com.google.android.gms.internal.measurement.zzfa (com.google.android.gms.internal.measurement.zzfa)
+.class public final Lcom/google/android/gms/internal/measurement/zzfa;
+.super Lcom/google/android/gms/internal/measurement/zzadp;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/measurement/zzafd;

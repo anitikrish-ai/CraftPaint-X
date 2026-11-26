@@ -1,0 +1,18 @@
+###### Class jp.fluct.mediation.gma.FluctMediationBannerAdAdapter (jp.fluct.mediation.gma.FluctMediationBannerAdAdapter)
+.class public Ljp/fluct/mediation/gma/FluctMediationBannerAdAdapter;
+.super Ljp/fluct/mediation/gma/FluctMediationAdapter;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Ljp/fluct/mediation/gma/FluctMediationAdapter;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

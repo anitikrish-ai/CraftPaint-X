@@ -1,0 +1,315 @@
+###### Class com.google.android.gms.internal.ads.zzghi (com.google.android.gms.internal.ads.zzghi)
+.class public final Lcom/google/android/gms/internal/ads/zzghi;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzghg;
+
+
+# instance fields
+.field public final a:Ljava/util/concurrent/Executor;
+
+.field public final b:Ljava/util/PriorityQueue;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/concurrent/Executor;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/util/PriorityQueue;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Ljava/util/PriorityQueue;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lcom/google/android/gms/internal/ads/zzghi;->b:Ljava/util/PriorityQueue;
+
+    .line 10
+    .line 11
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzghi;->a:Ljava/util/concurrent/Executor;
+
+    .line 12
+    .line 13
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Runnable;J)V
+    .registers 6
+
+    .line 1
+    const-wide/16 v0, 0x0
+
+    .line 2
+    .line 3
+    cmp-long v0, p2, v0
+
+    .line 4
+    .line 5
+    if-gtz v0, :cond_c
+
+    .line 6
+    .line 7
+    iget-object p0, p0, Lcom/google/android/gms/internal/ads/zzghi;->a:Ljava/util/concurrent/Executor;
+
+    .line 8
+    .line 9
+    invoke-interface {p0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+
+    .line 13
+    :cond_c
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-wide v0
+
+    .line 17
+    add-long/2addr v0, p2
+
+    .line 18
+    new-instance p2, Lis4;
+
+    .line 19
+    .line 20
+    invoke-direct {p2, p1, v0, v1}, Lis4;-><init>(Ljava/lang/Runnable;J)V
+
+    .line 21
+    .line 22
+    .line 23
+    iget-object p0, p0, Lcom/google/android/gms/internal/ads/zzghi;->b:Ljava/util/PriorityQueue;
+
+    .line 24
+    .line 25
+    monitor-enter p0
+
+    .line 26
+    :try_start_19
+    invoke-virtual {p0, p2}, Ljava/util/PriorityQueue;->add(Ljava/lang/Object;)Z
+
+    .line 27
+    .line 28
+    .line 29
+    monitor-exit p0
+
+    .line 30
+    return-void
+
+    .line 31
+    :catchall_1e
+    move-exception p1
+
+    .line 32
+    monitor-exit p0
+    :try_end_20
+    .catchall {:try_start_19 .. :try_end_20} :catchall_1e
+
+    .line 33
+    throw p1
+.end method
+
+.method public final zzb()V
+    .registers 8
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzghi;->b:Ljava/util/PriorityQueue;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_3
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result v1
+
+    .line 8
+    if-eqz v1, :cond_d
+
+    .line 9
+    .line 10
+    monitor-exit v0
+
+    .line 11
+    return-void
+
+    .line 12
+    :catchall_b
+    move-exception p0
+
+    .line 13
+    goto :goto_4e
+
+    .line 14
+    :cond_d
+    new-instance v1, Ljava/util/PriorityQueue;
+
+    .line 15
+    .line 16
+    invoke-direct {v1}, Ljava/util/PriorityQueue;-><init>()V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-wide v2
+
+    .line 23
+    invoke-virtual {v0}, Ljava/util/PriorityQueue;->peek()Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v4
+
+    .line 27
+    check-cast v4, Lis4;
+
+    .line 28
+    .line 29
+    :goto_1c
+    if-eqz v4, :cond_34
+
+    .line 30
+    .line 31
+    iget-wide v5, v4, Lis4;->b:J
+
+    .line 32
+    .line 33
+    cmp-long v5, v5, v2
+
+    .line 34
+    .line 35
+    if-gtz v5, :cond_34
+
+    .line 36
+    .line 37
+    invoke-virtual {v1, v4}, Ljava/util/PriorityQueue;->add(Ljava/lang/Object;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {v0}, Ljava/util/PriorityQueue;->poll()Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v4
+
+    .line 44
+    check-cast v4, Lis4;
+
+    .line 45
+    .line 46
+    invoke-virtual {v0}, Ljava/util/PriorityQueue;->peek()Ljava/lang/Object;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v4
+
+    .line 50
+    check-cast v4, Lis4;
+
+    .line 51
+    .line 52
+    goto :goto_1c
+
+    .line 53
+    :cond_34
+    monitor-exit v0
+    :try_end_35
+    .catchall {:try_start_3 .. :try_end_35} :catchall_b
+
+    .line 54
+    invoke-virtual {v1}, Ljava/util/PriorityQueue;->iterator()Ljava/util/Iterator;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v0
+
+    .line 58
+    :catch_39
+    :goto_39
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v1
+
+    .line 62
+    if-eqz v1, :cond_4d
+
+    .line 63
+    .line 64
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v1
+
+    .line 68
+    check-cast v1, Lis4;
+
+    .line 69
+    .line 70
+    :try_start_45
+    iget-object v2, p0, Lcom/google/android/gms/internal/ads/zzghi;->a:Ljava/util/concurrent/Executor;
+
+    .line 71
+    .line 72
+    iget-object v1, v1, Lis4;->a:Ljava/lang/Runnable;
+
+    .line 73
+    .line 74
+    invoke-interface {v2, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    :try_end_4c
+    .catch Ljava/lang/RuntimeException; {:try_start_45 .. :try_end_4c} :catch_39
+
+    .line 75
+    .line 76
+    .line 77
+    goto :goto_39
+
+    .line 78
+    :cond_4d
+    return-void
+
+    .line 79
+    :goto_4e
+    :try_start_4e
+    monitor-exit v0
+    :try_end_4f
+    .catchall {:try_start_4e .. :try_end_4f} :catchall_b
+
+    .line 80
+    throw p0
+.end method

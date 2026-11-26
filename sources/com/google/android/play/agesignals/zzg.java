@@ -1,0 +1,34 @@
+package com.google.android.play.agesignals;
+
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.ResultReceiver;
+import com.google.android.gms.internal.playcore_age_signals.zzd;
+import com.google.android.gms.tasks.TaskCompletionSource;
+import defpackage.n45;
+import defpackage.n95;
+import java.util.Objects;
+
+/* JADX INFO: loaded from: classes3.dex */
+final class zzg extends ResultReceiver {
+    public final /* synthetic */ TaskCompletionSource a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zzg(n45 n45Var, Handler handler, TaskCompletionSource taskCompletionSource) {
+        super(handler);
+        this.a = taskCompletionSource;
+        Objects.requireNonNull(n45Var);
+    }
+
+    @Override // android.os.ResultReceiver
+    public final void onReceiveResult(int i, Bundle bundle) {
+        TaskCompletionSource taskCompletionSource = this.a;
+        if (i == 1) {
+            zzd zzdVar = n45.d;
+            taskCompletionSource.trySetResult(new n95(1));
+        } else {
+            zzd zzdVar2 = n45.d;
+            taskCompletionSource.trySetResult(new n95(2));
+        }
+    }
+}

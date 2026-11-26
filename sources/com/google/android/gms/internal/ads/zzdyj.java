@@ -1,0 +1,16 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzdyj {
+    public final String a;
+    public final zzbyu b;
+    public final zzbyu c;
+    public final boolean d;
+
+    public zzdyj(String str, zzbyu zzbyuVar, zzbyu zzbyuVar2, boolean z) {
+        this.a = str;
+        this.b = zzbyuVar;
+        this.c = zzbyuVar2;
+        this.d = z;
+    }
+}

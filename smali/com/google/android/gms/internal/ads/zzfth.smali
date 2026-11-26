@@ -1,0 +1,7 @@
+###### Class com.google.android.gms.internal.ads.zzfth (com.google.android.gms.internal.ads.zzfth)
+.class public final Lcom/google/android/gms/internal/ads/zzfth;
+.super Lcom/google/android/gms/internal/ads/zzigw;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zziij;

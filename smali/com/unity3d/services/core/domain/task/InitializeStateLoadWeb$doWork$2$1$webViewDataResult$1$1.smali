@@ -1,0 +1,684 @@
+###### Class com.unity3d.services.core.domain.task.InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1 (com.unity3d.services.core.domain.task.InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1)
+.class final Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;
+.super Lk13;
+.source "SourceFile"
+
+# interfaces
+.implements Lz11;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lk13;",
+        "Lz11;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0003H\u008a@"
+    }
+    d2 = {
+        "<anonymous>",
+        "Lcom/unity3d/services/core/network/model/HttpResponse;",
+        "it",
+        ""
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation runtime Lva0;
+    c = "com.unity3d.services.core.domain.task.InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1"
+    f = "InitializeStateLoadWeb.kt"
+    l = {
+        0x39
+    }
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field final synthetic $request:Lcom/unity3d/services/core/network/model/HttpRequest;
+
+.field synthetic I$0:I
+
+.field label:I
+
+.field final synthetic this$0:Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;
+
+
+# direct methods
+.method public constructor <init>(Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;Lcom/unity3d/services/core/network/model/HttpRequest;Ld50;)V
+    .registers 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;",
+            "Lcom/unity3d/services/core/network/model/HttpRequest;",
+            "Ld50;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->this$0:Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->$request:Lcom/unity3d/services/core/network/model/HttpRequest;
+
+    .line 4
+    .line 5
+    const/4 p1, 0x2
+
+    .line 6
+    invoke-direct {p0, p1, p3}, Lk13;-><init>(ILd50;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Ld50;)Ld50;
+    .registers 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Ld50;",
+            ")",
+            "Ld50;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->this$0:Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->$request:Lcom/unity3d/services/core/network/model/HttpRequest;
+
+    .line 6
+    .line 7
+    invoke-direct {v0, v1, p0, p2}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;-><init>(Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;Lcom/unity3d/services/core/network/model/HttpRequest;Ld50;)V
+
+    .line 8
+    .line 9
+    .line 10
+    check-cast p1, Ljava/lang/Number;
+
+    .line 11
+    .line 12
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p0
+
+    .line 16
+    iput p0, v0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->I$0:I
+
+    .line 17
+    .line 18
+    return-object v0
+.end method
+
+.method public final invoke(ILd50;)Ljava/lang/Object;
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I",
+            "Ld50;",
+            ")",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    invoke-virtual {p0, p1, p2}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->create(Ljava/lang/Object;Ld50;)Ld50;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    check-cast p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;
+
+    .line 10
+    .line 11
+    sget-object p1, Lsc3;->a:Lsc3;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    .line 18
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    check-cast p2, Ld50;
+
+    invoke-virtual {p0, p1, p2}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->invoke(ILd50;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 7
+
+    .line 1
+    iget v0, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->label:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const/4 v2, 0x1
+
+    .line 5
+    if-eqz v0, :cond_12
+
+    .line 6
+    .line 7
+    if-ne v0, v2, :cond_c
+
+    .line 8
+    .line 9
+    invoke-static {p1}, Li80;->D(Ljava/lang/Object;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object p1
+
+    .line 13
+    :cond_c
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 14
+    .line 15
+    invoke-static {p0}, Lbq;->k(Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-object v1
+
+    .line 19
+    :cond_12
+    invoke-static {p1}, Li80;->D(Ljava/lang/Object;)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget p1, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->I$0:I
+
+    .line 23
+    .line 24
+    if-lez p1, :cond_20
+
+    .line 25
+    .line 26
+    invoke-static {}, Lcom/unity3d/services/core/configuration/InitializeEventsMetricSender;->getInstance()Lcom/unity3d/services/core/configuration/IInitializeEventsMetricSender;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p1
+
+    .line 30
+    invoke-interface {p1}, Lcom/unity3d/services/core/configuration/IInitializeEventsMetricSender;->onRetryWebview()V
+
+    .line 31
+    .line 32
+    .line 33
+    :cond_20
+    iget-object p1, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->this$0:Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;
+
+    .line 34
+    .line 35
+    invoke-static {p1}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;->access$getDispatchers$p(Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;)Lcom/unity3d/services/core/domain/ISDKDispatchers;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object p1
+
+    .line 39
+    invoke-interface {p1}, Lcom/unity3d/services/core/domain/ISDKDispatchers;->getIo()Lu50;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p1
+
+    .line 43
+    new-instance v0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;
+
+    .line 44
+    .line 45
+    iget-object v3, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->this$0:Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;
+
+    .line 46
+    .line 47
+    iget-object v4, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->$request:Lcom/unity3d/services/core/network/model/HttpRequest;
+
+    .line 48
+    .line 49
+    invoke-direct {v0, v3, v4, v1}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;-><init>(Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;Lcom/unity3d/services/core/network/model/HttpRequest;Ld50;)V
+
+    .line 50
+    .line 51
+    .line 52
+    iput v2, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->label:I
+
+    .line 53
+    .line 54
+    invoke-static {p1, v0, p0}, Lbe5;->G(Lr50;Lz11;Ld50;)Ljava/lang/Object;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p0
+
+    .line 58
+    sget-object p1, Ld60;->a:Ld60;
+
+    .line 59
+    .line 60
+    if-ne p0, p1, :cond_3e
+
+    .line 61
+    .line 62
+    return-object p1
+
+    .line 63
+    :cond_3e
+    return-object p0
+.end method
+
+###### Class com.unity3d.services.core.domain.task.InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1.AnonymousClass1 (com.unity3d.services.core.domain.task.InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1)
+.class final Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;
+.super Lk13;
+.source "SourceFile"
+
+# interfaces
+.implements Lz11;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lk13;",
+        "Lz11;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\u008a@\u00a2\u0006\u0004\u0008\u0002\u0010\u0003"
+    }
+    d2 = {
+        "Lc60;",
+        "Lcom/unity3d/services/core/network/model/HttpResponse;",
+        "<anonymous>",
+        "(Lc60;)Lcom/unity3d/services/core/network/model/HttpResponse;"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+.end annotation
+
+.annotation runtime Lva0;
+    c = "com.unity3d.services.core.domain.task.InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1"
+    f = "InitializeStateLoadWeb.kt"
+    l = {
+        0x39,
+        0x39
+    }
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field final synthetic $request:Lcom/unity3d/services/core/network/model/HttpRequest;
+
+.field label:I
+
+.field final synthetic this$0:Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;
+
+
+# direct methods
+.method public constructor <init>(Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;Lcom/unity3d/services/core/network/model/HttpRequest;Ld50;)V
+    .registers 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;",
+            "Lcom/unity3d/services/core/network/model/HttpRequest;",
+            "Ld50;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->this$0:Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->$request:Lcom/unity3d/services/core/network/model/HttpRequest;
+
+    .line 4
+    .line 5
+    const/4 p1, 0x2
+
+    .line 6
+    invoke-direct {p0, p1, p3}, Lk13;-><init>(ILd50;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Ld50;)Ld50;
+    .registers 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Ld50;",
+            ")",
+            "Ld50;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance p1, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->this$0:Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->$request:Lcom/unity3d/services/core/network/model/HttpRequest;
+
+    .line 6
+    .line 7
+    invoke-direct {p1, v0, p0, p2}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;-><init>(Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;Lcom/unity3d/services/core/network/model/HttpRequest;Ld50;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p1
+.end method
+
+.method public final invoke(Lc60;Ld50;)Ljava/lang/Object;
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lc60;",
+            "Ld50;",
+            ")",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->create(Ljava/lang/Object;Ld50;)Ld50;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    check-cast p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;
+
+    .line 6
+    .line 7
+    sget-object p1, Lsc3;->a:Lsc3;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    return-object p0
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    .line 14
+    check-cast p1, Lc60;
+
+    check-cast p2, Ld50;
+
+    invoke-virtual {p0, p1, p2}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->invoke(Lc60;Ld50;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 12
+
+    .line 1
+    iget v0, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->label:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    const/4 v2, 0x1
+
+    .line 5
+    sget-object v3, Ld60;->a:Ld60;
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_1b
+
+    .line 8
+    .line 9
+    if-eq v0, v2, :cond_17
+
+    .line 10
+    .line 11
+    if-ne v0, v1, :cond_10
+
+    .line 12
+    .line 13
+    invoke-static {p1}, Li80;->D(Ljava/lang/Object;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-object p1
+
+    .line 17
+    :cond_10
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 18
+    .line 19
+    invoke-static {p0}, Lbq;->k(Ljava/lang/String;)V
+
+    .line 20
+    .line 21
+    .line 22
+    const/4 p0, 0x0
+
+    .line 23
+    return-object p0
+
+    .line 24
+    :cond_17
+    invoke-static {p1}, Li80;->D(Ljava/lang/Object;)V
+
+    .line 25
+    .line 26
+    .line 27
+    goto :goto_2d
+
+    .line 28
+    :cond_1b
+    invoke-static {p1}, Li80;->D(Ljava/lang/Object;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object p1, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->this$0:Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;
+
+    .line 32
+    .line 33
+    invoke-static {p1}, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;->access$getHttpClientProvider$p(Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb;)Lcom/unity3d/ads/core/domain/HttpClientProvider;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p1
+
+    .line 37
+    iput v2, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->label:I
+
+    .line 38
+    .line 39
+    invoke-interface {p1, p0}, Lcom/unity3d/ads/core/domain/HttpClientProvider;->invoke(Ld50;)Ljava/lang/Object;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p1
+
+    .line 43
+    if-ne p1, v3, :cond_2d
+
+    .line 44
+    .line 45
+    goto :goto_3e
+
+    .line 46
+    :cond_2d
+    :goto_2d
+    move-object v4, p1
+
+    .line 47
+    check-cast v4, Lcom/unity3d/services/core/network/core/HttpClient;
+
+    .line 48
+    .line 49
+    iget-object v5, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->$request:Lcom/unity3d/services/core/network/model/HttpRequest;
+
+    .line 50
+    .line 51
+    iput v1, p0, Lcom/unity3d/services/core/domain/task/InitializeStateLoadWeb$doWork$2$1$webViewDataResult$1$1$1;->label:I
+
+    .line 52
+    .line 53
+    const/4 v6, 0x0
+
+    .line 54
+    const/4 v8, 0x2
+
+    .line 55
+    const/4 v9, 0x0
+
+    .line 56
+    move-object v7, p0
+
+    .line 57
+    invoke-static/range {v4 .. v9}, Lcom/unity3d/services/core/network/core/HttpClient$DefaultImpls;->execute$default(Lcom/unity3d/services/core/network/core/HttpClient;Lcom/unity3d/services/core/network/model/HttpRequest;ZLd50;ILjava/lang/Object;)Ljava/lang/Object;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p0
+
+    .line 61
+    if-ne p0, v3, :cond_3f
+
+    .line 62
+    .line 63
+    :goto_3e
+    return-object v3
+
+    .line 64
+    :cond_3f
+    return-object p0
+.end method

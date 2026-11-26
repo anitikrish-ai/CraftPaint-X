@@ -1,0 +1,50 @@
+###### Class defpackage.md2 (md2)
+.class public abstract Lmd2;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final a:[I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    .line 1
+    const/16 v0, 0xc
+
+    .line 2
+    .line 3
+    new-array v0, v0, [I
+
+    .line 4
+    .line 5
+    fill-array-data v0, :array_a
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lmd2;->a:[I
+
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :array_a
+    .array-data 4
+        0x10100c4
+        0x10100eb
+        0x10100f1
+        0x7f0401be
+        0x7f0401bf
+        0x7f0401c0
+        0x7f0401c1
+        0x7f0401c2
+        0x7f04025c
+        0x7f040381
+        0x7f0403ca
+        0x7f0403d5
+    .end array-data
+.end method

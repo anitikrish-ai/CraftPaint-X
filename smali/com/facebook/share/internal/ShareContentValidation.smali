@@ -1,0 +1,2305 @@
+###### Class com.facebook.share.internal.ShareContentValidation (com.facebook.share.internal.ShareContentValidation)
+.class public final Lcom/facebook/share/internal/ShareContentValidation;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/facebook/share/internal/ShareContentValidation$ApiValidator;,
+        Lcom/facebook/share/internal/ShareContentValidation$StoryShareValidator;,
+        Lcom/facebook/share/internal/ShareContentValidation$Validator;,
+        Lcom/facebook/share/internal/ShareContentValidation$WebShareValidator;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000z\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0006\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0007\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u000c\u0008\u00c6\u0002\u0018\u00002\u00020\u0001:\u0004EFGHB\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J!\u0010\u0007\u001a\u00020\u00062\u0010\u0010\u0005\u001a\u000c\u0012\u0002\u0008\u0003\u0012\u0002\u0008\u0003\u0018\u00010\u0004H\u0007\u00a2\u0006\u0004\u0008\u0007\u0010\u0008J!\u0010\t\u001a\u00020\u00062\u0010\u0010\u0005\u001a\u000c\u0012\u0002\u0008\u0003\u0012\u0002\u0008\u0003\u0018\u00010\u0004H\u0007\u00a2\u0006\u0004\u0008\t\u0010\u0008J!\u0010\n\u001a\u00020\u00062\u0010\u0010\u0005\u001a\u000c\u0012\u0002\u0008\u0003\u0012\u0002\u0008\u0003\u0018\u00010\u0004H\u0007\u00a2\u0006\u0004\u0008\n\u0010\u0008J!\u0010\u000b\u001a\u00020\u00062\u0010\u0010\u0005\u001a\u000c\u0012\u0002\u0008\u0003\u0012\u0002\u0008\u0003\u0018\u00010\u0004H\u0007\u00a2\u0006\u0004\u0008\u000b\u0010\u0008J!\u0010\u000c\u001a\u00020\u00062\u0010\u0010\u0005\u001a\u000c\u0012\u0002\u0008\u0003\u0012\u0002\u0008\u0003\u0018\u00010\u0004H\u0007\u00a2\u0006\u0004\u0008\u000c\u0010\u0008J)\u0010\u000f\u001a\u00020\u00062\u0010\u0010\u0005\u001a\u000c\u0012\u0002\u0008\u0003\u0012\u0002\u0008\u0003\u0018\u00010\u00042\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008\u000f\u0010\u0010J!\u0010\u0013\u001a\u00020\u00062\u0008\u0010\u0012\u001a\u0004\u0018\u00010\u00112\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008\u0013\u0010\u0014J\u001f\u0010\u0017\u001a\u00020\u00062\u0006\u0010\u0016\u001a\u00020\u00152\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008\u0017\u0010\u0018J\u001f\u0010\u001b\u001a\u00020\u00062\u0006\u0010\u001a\u001a\u00020\u00192\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008\u001b\u0010\u001cJ\u0019\u0010\u001f\u001a\u00020\u00062\u0008\u0010\u001e\u001a\u0004\u0018\u00010\u001dH\u0002\u00a2\u0006\u0004\u0008\u001f\u0010 J\u001f\u0010!\u001a\u00020\u00062\u0006\u0010\u001e\u001a\u00020\u001d2\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008!\u0010\"J\u001f\u0010#\u001a\u00020\u00062\u0006\u0010\u001e\u001a\u00020\u001d2\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008#\u0010\"J\u001f\u0010$\u001a\u00020\u00062\u0006\u0010\u001e\u001a\u00020\u001d2\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008$\u0010\"J\u001f\u0010\'\u001a\u00020\u00062\u0006\u0010&\u001a\u00020%2\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008\'\u0010(J!\u0010+\u001a\u00020\u00062\u0008\u0010*\u001a\u0004\u0018\u00010)2\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008+\u0010,J\u001f\u0010/\u001a\u00020\u00062\u0006\u0010.\u001a\u00020-2\u0006\u0010\u000e\u001a\u00020\rH\u0002\u00a2\u0006\u0004\u0008/\u00100J\'\u00103\u001a\u00020\u00062\u000e\u00102\u001a\n\u0012\u0002\u0008\u0003\u0012\u0002\u0008\u0003012\u0006\u0010\u000e\u001a\u00020\rH\u0007\u00a2\u0006\u0004\u00083\u00104J\u0017\u00107\u001a\u00020\u00062\u0006\u00106\u001a\u000205H\u0002\u00a2\u0006\u0004\u00087\u00108J\u0019\u0010;\u001a\u00020\u00062\u0008\u0010:\u001a\u0004\u0018\u000109H\u0002\u00a2\u0006\u0004\u0008;\u0010<J\u0017\u0010>\u001a\u00020\u00062\u0006\u0010:\u001a\u00020=H\u0002\u00a2\u0006\u0004\u0008>\u0010?R\u0014\u0010@\u001a\u00020\r8\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008@\u0010AR\u0014\u0010B\u001a\u00020\r8\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008B\u0010AR\u0014\u0010C\u001a\u00020\r8\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008C\u0010AR\u0014\u0010D\u001a\u00020\r8\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008D\u0010A\u00a8\u0006I"
+    }
+    d2 = {
+        "Lcom/facebook/share/internal/ShareContentValidation;",
+        "",
+        "<init>",
+        "()V",
+        "Lcom/facebook/share/model/ShareContent;",
+        "content",
+        "Lsc3;",
+        "validateForMessage",
+        "(Lcom/facebook/share/model/ShareContent;)V",
+        "validateForNativeShare",
+        "validateForWebShare",
+        "validateForApiShare",
+        "validateForStoryShare",
+        "Lcom/facebook/share/internal/ShareContentValidation$Validator;",
+        "validator",
+        "validate",
+        "(Lcom/facebook/share/model/ShareContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V",
+        "Lcom/facebook/share/model/ShareStoryContent;",
+        "storyContent",
+        "validateStoryContent",
+        "(Lcom/facebook/share/model/ShareStoryContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V",
+        "Lcom/facebook/share/model/ShareLinkContent;",
+        "linkContent",
+        "validateLinkContent",
+        "(Lcom/facebook/share/model/ShareLinkContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V",
+        "Lcom/facebook/share/model/SharePhotoContent;",
+        "photoContent",
+        "validatePhotoContent",
+        "(Lcom/facebook/share/model/SharePhotoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V",
+        "Lcom/facebook/share/model/SharePhoto;",
+        "photo",
+        "validatePhoto",
+        "(Lcom/facebook/share/model/SharePhoto;)V",
+        "validatePhotoForApi",
+        "(Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V",
+        "validatePhotoForNativeDialog",
+        "validatePhotoForWebDialog",
+        "Lcom/facebook/share/model/ShareVideoContent;",
+        "videoContent",
+        "validateVideoContent",
+        "(Lcom/facebook/share/model/ShareVideoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V",
+        "Lcom/facebook/share/model/ShareVideo;",
+        "video",
+        "validateVideo",
+        "(Lcom/facebook/share/model/ShareVideo;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V",
+        "Lcom/facebook/share/model/ShareMediaContent;",
+        "mediaContent",
+        "validateMediaContent",
+        "(Lcom/facebook/share/model/ShareMediaContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V",
+        "Lcom/facebook/share/model/ShareMedia;",
+        "medium",
+        "validateMedium",
+        "(Lcom/facebook/share/model/ShareMedia;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V",
+        "Lcom/facebook/share/model/ShareCameraEffectContent;",
+        "cameraEffectContent",
+        "validateCameraEffectContent",
+        "(Lcom/facebook/share/model/ShareCameraEffectContent;)V",
+        "Lcom/facebook/share/model/ShareMessengerActionButton;",
+        "button",
+        "validateShareMessengerActionButton",
+        "(Lcom/facebook/share/model/ShareMessengerActionButton;)V",
+        "Lcom/facebook/share/model/ShareMessengerURLActionButton;",
+        "validateShareMessengerURLActionButton",
+        "(Lcom/facebook/share/model/ShareMessengerURLActionButton;)V",
+        "webShareValidator",
+        "Lcom/facebook/share/internal/ShareContentValidation$Validator;",
+        "defaultValidator",
+        "apiValidator",
+        "storyValidator",
+        "ApiValidator",
+        "StoryShareValidator",
+        "Validator",
+        "WebShareValidator",
+        "facebook-common_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+.field private static final apiValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+.field private static final defaultValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+.field private static final storyValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+.field private static final webShareValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    .line 1
+    new-instance v0, Lcom/facebook/share/internal/ShareContentValidation;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/facebook/share/internal/ShareContentValidation;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    .line 7
+    .line 8
+    new-instance v0, Lcom/facebook/share/internal/ShareContentValidation$WebShareValidator;
+
+    .line 9
+    .line 10
+    invoke-direct {v0}, Lcom/facebook/share/internal/ShareContentValidation$WebShareValidator;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    sput-object v0, Lcom/facebook/share/internal/ShareContentValidation;->webShareValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 14
+    .line 15
+    new-instance v0, Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 16
+    .line 17
+    invoke-direct {v0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;-><init>()V
+
+    .line 18
+    .line 19
+    .line 20
+    sput-object v0, Lcom/facebook/share/internal/ShareContentValidation;->defaultValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 21
+    .line 22
+    new-instance v0, Lcom/facebook/share/internal/ShareContentValidation$ApiValidator;
+
+    .line 23
+    .line 24
+    invoke-direct {v0}, Lcom/facebook/share/internal/ShareContentValidation$ApiValidator;-><init>()V
+
+    .line 25
+    .line 26
+    .line 27
+    sput-object v0, Lcom/facebook/share/internal/ShareContentValidation;->apiValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 28
+    .line 29
+    new-instance v0, Lcom/facebook/share/internal/ShareContentValidation$StoryShareValidator;
+
+    .line 30
+    .line 31
+    invoke-direct {v0}, Lcom/facebook/share/internal/ShareContentValidation$StoryShareValidator;-><init>()V
+
+    .line 32
+    .line 33
+    .line 34
+    sput-object v0, Lcom/facebook/share/internal/ShareContentValidation;->storyValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 35
+    .line 36
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validateCameraEffectContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareCameraEffectContent;)V
+    .registers 2
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/facebook/share/internal/ShareContentValidation;->validateCameraEffectContent(Lcom/facebook/share/model/ShareCameraEffectContent;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validateLinkContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareLinkContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validateLinkContent(Lcom/facebook/share/model/ShareLinkContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validateMediaContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareMediaContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validateMediaContent(Lcom/facebook/share/model/ShareMediaContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validatePhotoContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/SharePhotoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validatePhotoContent(Lcom/facebook/share/model/SharePhotoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validatePhotoForApi(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validatePhotoForApi(Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validatePhotoForNativeDialog(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validatePhotoForNativeDialog(Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validatePhotoForWebDialog(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validatePhotoForWebDialog(Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validateStoryContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareStoryContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validateStoryContent(Lcom/facebook/share/model/ShareStoryContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validateVideo(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareVideo;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validateVideo(Lcom/facebook/share/model/ShareVideo;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$validateVideoContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareVideoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validateVideoContent(Lcom/facebook/share/model/ShareVideoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method private final validate(Lcom/facebook/share/model/ShareContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/share/model/ShareContent<",
+            "**>;",
+            "Lcom/facebook/share/internal/ShareContentValidation$Validator;",
+            ")V"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/facebook/FacebookException;
+        }
+    .end annotation
+
+    .line 1
+    if-eqz p1, :cond_3e
+
+    .line 2
+    .line 3
+    instance-of p0, p1, Lcom/facebook/share/model/ShareLinkContent;
+
+    .line 4
+    .line 5
+    if-eqz p0, :cond_c
+
+    .line 6
+    .line 7
+    check-cast p1, Lcom/facebook/share/model/ShareLinkContent;
+
+    .line 8
+    .line 9
+    invoke-virtual {p2, p1}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/ShareLinkContent;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+
+    .line 13
+    :cond_c
+    instance-of p0, p1, Lcom/facebook/share/model/SharePhotoContent;
+
+    .line 14
+    .line 15
+    if-eqz p0, :cond_16
+
+    .line 16
+    .line 17
+    check-cast p1, Lcom/facebook/share/model/SharePhotoContent;
+
+    .line 18
+    .line 19
+    invoke-virtual {p2, p1}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/SharePhotoContent;)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :cond_16
+    instance-of p0, p1, Lcom/facebook/share/model/ShareVideoContent;
+
+    .line 24
+    .line 25
+    if-eqz p0, :cond_20
+
+    .line 26
+    .line 27
+    check-cast p1, Lcom/facebook/share/model/ShareVideoContent;
+
+    .line 28
+    .line 29
+    invoke-virtual {p2, p1}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/ShareVideoContent;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :cond_20
+    instance-of p0, p1, Lcom/facebook/share/model/ShareMediaContent;
+
+    .line 34
+    .line 35
+    if-eqz p0, :cond_2a
+
+    .line 36
+    .line 37
+    check-cast p1, Lcom/facebook/share/model/ShareMediaContent;
+
+    .line 38
+    .line 39
+    invoke-virtual {p2, p1}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/ShareMediaContent;)V
+
+    .line 40
+    .line 41
+    .line 42
+    return-void
+
+    .line 43
+    :cond_2a
+    instance-of p0, p1, Lcom/facebook/share/model/ShareCameraEffectContent;
+
+    .line 44
+    .line 45
+    if-eqz p0, :cond_34
+
+    .line 46
+    .line 47
+    check-cast p1, Lcom/facebook/share/model/ShareCameraEffectContent;
+
+    .line 48
+    .line 49
+    invoke-virtual {p2, p1}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/ShareCameraEffectContent;)V
+
+    .line 50
+    .line 51
+    .line 52
+    return-void
+
+    .line 53
+    :cond_34
+    instance-of p0, p1, Lcom/facebook/share/model/ShareStoryContent;
+
+    .line 54
+    .line 55
+    if-eqz p0, :cond_3d
+
+    .line 56
+    .line 57
+    check-cast p1, Lcom/facebook/share/model/ShareStoryContent;
+
+    .line 58
+    .line 59
+    invoke-virtual {p2, p1}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/ShareStoryContent;)V
+
+    .line 60
+    .line 61
+    .line 62
+    :cond_3d
+    return-void
+
+    .line 63
+    :cond_3e
+    const-string p0, "Must provide non-null content to share"
+
+    .line 64
+    .line 65
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 66
+    .line 67
+    .line 68
+    return-void
+.end method
+
+.method private final validateCameraEffectContent(Lcom/facebook/share/model/ShareCameraEffectContent;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareCameraEffectContent;->getEffectId()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-static {p0}, Lcom/facebook/internal/Utility;->isNullOrEmpty(Ljava/lang/String;)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    if-nez p0, :cond_b
+
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :cond_b
+    const-string p0, "Must specify a non-empty effectId"
+
+    .line 13
+    .line 14
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public static final validateForApiShare(Lcom/facebook/share/model/ShareContent;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/share/model/ShareContent<",
+            "**>;)V"
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    .line 2
+    .line 3
+    sget-object v1, Lcom/facebook/share/internal/ShareContentValidation;->apiValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, v1}, Lcom/facebook/share/internal/ShareContentValidation;->validate(Lcom/facebook/share/model/ShareContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public static final validateForMessage(Lcom/facebook/share/model/ShareContent;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/share/model/ShareContent<",
+            "**>;)V"
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    .line 2
+    .line 3
+    sget-object v1, Lcom/facebook/share/internal/ShareContentValidation;->defaultValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, v1}, Lcom/facebook/share/internal/ShareContentValidation;->validate(Lcom/facebook/share/model/ShareContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public static final validateForNativeShare(Lcom/facebook/share/model/ShareContent;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/share/model/ShareContent<",
+            "**>;)V"
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    .line 2
+    .line 3
+    sget-object v1, Lcom/facebook/share/internal/ShareContentValidation;->defaultValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, v1}, Lcom/facebook/share/internal/ShareContentValidation;->validate(Lcom/facebook/share/model/ShareContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public static final validateForStoryShare(Lcom/facebook/share/model/ShareContent;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/share/model/ShareContent<",
+            "**>;)V"
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    .line 2
+    .line 3
+    sget-object v1, Lcom/facebook/share/internal/ShareContentValidation;->storyValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, v1}, Lcom/facebook/share/internal/ShareContentValidation;->validate(Lcom/facebook/share/model/ShareContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public static final validateForWebShare(Lcom/facebook/share/model/ShareContent;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/share/model/ShareContent<",
+            "**>;)V"
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    .line 2
+    .line 3
+    sget-object v1, Lcom/facebook/share/internal/ShareContentValidation;->webShareValidator:Lcom/facebook/share/internal/ShareContentValidation$Validator;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, v1}, Lcom/facebook/share/internal/ShareContentValidation;->validate(Lcom/facebook/share/model/ShareContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method private final validateLinkContent(Lcom/facebook/share/model/ShareLinkContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareContent;->getContentUrl()Landroid/net/Uri;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    if-eqz p0, :cond_12
+
+    .line 6
+    .line 7
+    invoke-static {p0}, Lcom/facebook/internal/Utility;->isWebUri(Landroid/net/Uri;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    if-eqz p0, :cond_d
+
+    .line 12
+    .line 13
+    goto :goto_12
+
+    .line 14
+    :cond_d
+    const-string p0, "Content Url must be an http:// or https:// url"
+
+    .line 15
+    .line 16
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_12
+    :goto_12
+    return-void
+.end method
+
+.method private final validateMediaContent(Lcom/facebook/share/model/ShareMediaContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 4
+
+    .line 1
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareMediaContent;->getMedia()Ljava/util/List;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    if-eqz p0, :cond_43
+
+    .line 6
+    .line 7
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    if-nez p1, :cond_43
+
+    .line 12
+    .line 13
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    const/4 v0, 0x6
+
+    .line 18
+    if-gt p1, v0, :cond_28
+
+    .line 19
+    .line 20
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p0
+
+    .line 24
+    :goto_17
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p1
+
+    .line 28
+    if-eqz p1, :cond_27
+
+    .line 29
+    .line 30
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    check-cast p1, Lcom/facebook/share/model/ShareMedia;
+
+    .line 35
+    .line 36
+    invoke-virtual {p2, p1}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/ShareMedia;)V
+
+    .line 37
+    .line 38
+    .line 39
+    goto :goto_17
+
+    .line 40
+    :cond_27
+    return-void
+
+    .line 41
+    :cond_28
+    new-instance p0, Lcom/facebook/FacebookException;
+
+    .line 42
+    .line 43
+    sget-object p1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    .line 44
+    .line 45
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object p2
+
+    .line 49
+    filled-new-array {p2}, [Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p2
+
+    .line 53
+    const/4 v0, 0x1
+
+    .line 54
+    invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p2
+
+    .line 58
+    const-string v0, "Cannot add more than %d media."
+
+    .line 59
+    .line 60
+    invoke-static {p1, v0, p2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p1
+
+    .line 64
+    invoke-direct {p0, p1}, Lcom/facebook/FacebookException;-><init>(Ljava/lang/String;)V
+
+    .line 65
+    .line 66
+    .line 67
+    throw p0
+
+    .line 68
+    :cond_43
+    const-string p0, "Must specify at least one medium in ShareMediaContent."
+
+    .line 69
+    .line 70
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 71
+    .line 72
+    .line 73
+    return-void
+.end method
+
+.method public static final validateMedium(Lcom/facebook/share/model/ShareMedia;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/share/model/ShareMedia<",
+            "**>;",
+            "Lcom/facebook/share/internal/ShareContentValidation$Validator;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    instance-of v0, p0, Lcom/facebook/share/model/SharePhoto;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_10
+
+    .line 10
+    .line 11
+    check-cast p0, Lcom/facebook/share/model/SharePhoto;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, p0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/SharePhoto;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+
+    .line 17
+    :cond_10
+    instance-of v0, p0, Lcom/facebook/share/model/ShareVideo;
+
+    .line 18
+    .line 19
+    if-eqz v0, :cond_1a
+
+    .line 20
+    .line 21
+    check-cast p0, Lcom/facebook/share/model/ShareVideo;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, p0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/ShareVideo;)V
+
+    .line 24
+    .line 25
+    .line 26
+    return-void
+
+    .line 27
+    :cond_1a
+    new-instance p1, Lcom/facebook/FacebookException;
+
+    .line 28
+    .line 29
+    sget-object v0, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    .line 30
+    .line 31
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object p0
+
+    .line 35
+    invoke-virtual {p0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object p0
+
+    .line 39
+    filled-new-array {p0}, [Ljava/lang/Object;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p0
+
+    .line 43
+    const/4 v1, 0x1
+
+    .line 44
+    invoke-static {p0, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p0
+
+    .line 48
+    const-string v1, "Invalid media type: %s"
+
+    .line 49
+    .line 50
+    invoke-static {v0, v1, p0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p0
+
+    .line 54
+    invoke-direct {p1, p0}, Lcom/facebook/FacebookException;-><init>(Ljava/lang/String;)V
+
+    .line 55
+    .line 56
+    .line 57
+    throw p1
+.end method
+
+.method private final validatePhoto(Lcom/facebook/share/model/SharePhoto;)V
+    .registers 2
+
+    .line 1
+    if-eqz p1, :cond_15
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Lcom/facebook/share/model/SharePhoto;->getBitmap()Landroid/graphics/Bitmap;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p1}, Lcom/facebook/share/model/SharePhoto;->getImageUrl()Landroid/net/Uri;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
+
+    .line 11
+    if-nez p0, :cond_14
+
+    .line 12
+    .line 13
+    if-eqz p1, :cond_f
+
+    .line 14
+    .line 15
+    goto :goto_14
+
+    .line 16
+    :cond_f
+    const-string p0, "SharePhoto does not have a Bitmap or ImageUrl specified"
+
+    .line 17
+    .line 18
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    :cond_14
+    :goto_14
+    return-void
+
+    .line 22
+    :cond_15
+    const-string p0, "Cannot share a null SharePhoto"
+
+    .line 23
+    .line 24
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+.end method
+
+.method private final validatePhotoContent(Lcom/facebook/share/model/SharePhotoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 4
+
+    .line 1
+    invoke-virtual {p1}, Lcom/facebook/share/model/SharePhotoContent;->getPhotos()Ljava/util/List;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    if-eqz p0, :cond_43
+
+    .line 6
+    .line 7
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    if-nez p1, :cond_43
+
+    .line 12
+    .line 13
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    const/4 v0, 0x6
+
+    .line 18
+    if-gt p1, v0, :cond_28
+
+    .line 19
+    .line 20
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p0
+
+    .line 24
+    :goto_17
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p1
+
+    .line 28
+    if-eqz p1, :cond_27
+
+    .line 29
+    .line 30
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    check-cast p1, Lcom/facebook/share/model/SharePhoto;
+
+    .line 35
+    .line 36
+    invoke-virtual {p2, p1}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/SharePhoto;)V
+
+    .line 37
+    .line 38
+    .line 39
+    goto :goto_17
+
+    .line 40
+    :cond_27
+    return-void
+
+    .line 41
+    :cond_28
+    new-instance p0, Lcom/facebook/FacebookException;
+
+    .line 42
+    .line 43
+    sget-object p1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    .line 44
+    .line 45
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object p2
+
+    .line 49
+    filled-new-array {p2}, [Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p2
+
+    .line 53
+    const/4 v0, 0x1
+
+    .line 54
+    invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p2
+
+    .line 58
+    const-string v0, "Cannot add more than %d photos."
+
+    .line 59
+    .line 60
+    invoke-static {p1, v0, p2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p1
+
+    .line 64
+    invoke-direct {p0, p1}, Lcom/facebook/FacebookException;-><init>(Ljava/lang/String;)V
+
+    .line 65
+    .line 66
+    .line 67
+    throw p0
+
+    .line 68
+    :cond_43
+    const-string p0, "Must specify at least one Photo in SharePhotoContent."
+
+    .line 69
+    .line 70
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 71
+    .line 72
+    .line 73
+    return-void
+.end method
+
+.method private final validatePhotoForApi(Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/facebook/share/internal/ShareContentValidation;->validatePhoto(Lcom/facebook/share/model/SharePhoto;)V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Lcom/facebook/share/model/SharePhoto;->getBitmap()Landroid/graphics/Bitmap;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    invoke-virtual {p1}, Lcom/facebook/share/model/SharePhoto;->getImageUrl()Landroid/net/Uri;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    if-nez p0, :cond_19
+
+    .line 13
+    .line 14
+    invoke-static {p1}, Lcom/facebook/internal/Utility;->isWebUri(Landroid/net/Uri;)Z
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p0
+
+    .line 18
+    if-nez p0, :cond_14
+
+    .line 19
+    .line 20
+    goto :goto_19
+
+    .line 21
+    :cond_14
+    const-string p0, "Cannot set the ImageUrl of a SharePhoto to the Uri of an image on the web when sharing SharePhotoContent"
+
+    .line 22
+    .line 23
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    :cond_19
+    :goto_19
+    return-void
+.end method
+
+.method private final validatePhotoForNativeDialog(Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/facebook/share/internal/ShareContentValidation;->validatePhotoForApi(Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Lcom/facebook/share/model/SharePhoto;->getBitmap()Landroid/graphics/Bitmap;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    if-nez p0, :cond_15
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Lcom/facebook/share/model/SharePhoto;->getImageUrl()Landroid/net/Uri;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    invoke-static {p0}, Lcom/facebook/internal/Utility;->isWebUri(Landroid/net/Uri;)Z
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p0
+
+    .line 18
+    if-nez p0, :cond_14
+
+    .line 19
+    .line 20
+    goto :goto_15
+
+    .line 21
+    :cond_14
+    return-void
+
+    .line 22
+    :cond_15
+    :goto_15
+    invoke-static {}, Lcom/facebook/FacebookSdk;->getApplicationContext()Landroid/content/Context;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    invoke-static {p0}, Lcom/facebook/internal/Validate;->hasContentProvider(Landroid/content/Context;)V
+
+    .line 27
+    .line 28
+    .line 29
+    return-void
+.end method
+
+.method private final validatePhotoForWebDialog(Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/facebook/share/internal/ShareContentValidation;->validatePhoto(Lcom/facebook/share/model/SharePhoto;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method private final validateShareMessengerActionButton(Lcom/facebook/share/model/ShareMessengerActionButton;)V
+    .registers 3
+
+    .line 1
+    if-nez p1, :cond_3
+
+    .line 2
+    .line 3
+    goto :goto_16
+
+    .line 4
+    :cond_3
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareMessengerActionButton;->getTitle()Ljava/lang/String;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
+
+    .line 8
+    invoke-static {v0}, Lcom/facebook/internal/Utility;->isNullOrEmpty(Ljava/lang/String;)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v0
+
+    .line 12
+    if-nez v0, :cond_17
+
+    .line 13
+    .line 14
+    instance-of v0, p1, Lcom/facebook/share/model/ShareMessengerURLActionButton;
+
+    .line 15
+    .line 16
+    if-eqz v0, :cond_16
+
+    .line 17
+    .line 18
+    check-cast p1, Lcom/facebook/share/model/ShareMessengerURLActionButton;
+
+    .line 19
+    .line 20
+    invoke-direct {p0, p1}, Lcom/facebook/share/internal/ShareContentValidation;->validateShareMessengerURLActionButton(Lcom/facebook/share/model/ShareMessengerURLActionButton;)V
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_16
+    :goto_16
+    return-void
+
+    .line 24
+    :cond_17
+    const-string p0, "Must specify title for ShareMessengerActionButton"
+
+    .line 25
+    .line 26
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    return-void
+.end method
+
+.method private final validateShareMessengerURLActionButton(Lcom/facebook/share/model/ShareMessengerURLActionButton;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareMessengerURLActionButton;->getUrl()Landroid/net/Uri;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    if-eqz p0, :cond_7
+
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_7
+    const-string p0, "Must specify url for ShareMessengerURLActionButton"
+
+    .line 9
+    .line 10
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method private final validateStoryContent(Lcom/facebook/share/model/ShareStoryContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    if-eqz p1, :cond_29
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareStoryContent;->getBackgroundAsset()Lcom/facebook/share/model/ShareMedia;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    if-nez p0, :cond_e
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareStoryContent;->getStickerAsset()Lcom/facebook/share/model/SharePhoto;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    if-eqz p0, :cond_29
+
+    .line 14
+    .line 15
+    :cond_e
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareStoryContent;->getBackgroundAsset()Lcom/facebook/share/model/ShareMedia;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    if-eqz p0, :cond_1b
+
+    .line 20
+    .line 21
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareStoryContent;->getBackgroundAsset()Lcom/facebook/share/model/ShareMedia;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
+
+    .line 25
+    invoke-virtual {p2, p0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/ShareMedia;)V
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_1b
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareStoryContent;->getStickerAsset()Lcom/facebook/share/model/SharePhoto;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    if-eqz p0, :cond_28
+
+    .line 33
+    .line 34
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareStoryContent;->getStickerAsset()Lcom/facebook/share/model/SharePhoto;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p0
+
+    .line 38
+    invoke-virtual {p2, p0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/SharePhoto;)V
+
+    .line 39
+    .line 40
+    .line 41
+    :cond_28
+    return-void
+
+    .line 42
+    :cond_29
+    const-string p0, "Must pass the Facebook app a background asset, a sticker asset, or both"
+
+    .line 43
+    .line 44
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 45
+    .line 46
+    .line 47
+    return-void
+.end method
+
+.method private final validateVideo(Lcom/facebook/share/model/ShareVideo;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    if-eqz p1, :cond_21
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareVideo;->getLocalUrl()Landroid/net/Uri;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    if-eqz p0, :cond_1b
+
+    .line 8
+    .line 9
+    invoke-static {p0}, Lcom/facebook/internal/Utility;->isContentUri(Landroid/net/Uri;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    if-nez p1, :cond_1a
+
+    .line 14
+    .line 15
+    invoke-static {p0}, Lcom/facebook/internal/Utility;->isFileUri(Landroid/net/Uri;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p0
+
+    .line 19
+    if-eqz p0, :cond_15
+
+    .line 20
+    .line 21
+    goto :goto_1a
+
+    .line 22
+    :cond_15
+    const-string p0, "ShareVideo must reference a video that is on the device"
+
+    .line 23
+    .line 24
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    :cond_1a
+    :goto_1a
+    return-void
+
+    .line 28
+    :cond_1b
+    const-string p0, "ShareVideo does not have a LocalUrl specified"
+
+    .line 29
+    .line 30
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    return-void
+
+    .line 34
+    :cond_21
+    const-string p0, "Cannot share a null ShareVideo"
+
+    .line 35
+    .line 36
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 37
+    .line 38
+    .line 39
+    return-void
+.end method
+
+.method private final validateVideoContent(Lcom/facebook/share/model/ShareVideoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareVideoContent;->getVideo()Lcom/facebook/share/model/ShareVideo;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-virtual {p2, p0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/ShareVideo;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareVideoContent;->getPreviewPhoto()Lcom/facebook/share/model/SharePhoto;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    if-eqz p0, :cond_10
+
+    .line 13
+    .line 14
+    invoke-virtual {p2, p0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;->validate(Lcom/facebook/share/model/SharePhoto;)V
+
+    .line 15
+    .line 16
+    .line 17
+    :cond_10
+    return-void
+.end method
+
+###### Class com.facebook.share.internal.ShareContentValidation.ApiValidator (com.facebook.share.internal.ShareContentValidation$ApiValidator)
+.class final Lcom/facebook/share/internal/ShareContentValidation$ApiValidator;
+.super Lcom/facebook/share/internal/ShareContentValidation$Validator;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/facebook/share/internal/ShareContentValidation;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "ApiValidator"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u00002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0002\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0005\u001a\u00020\u0004H\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u0008J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\n\u001a\u00020\tH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u000bJ\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\r\u001a\u00020\u000cH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u000eJ\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0010\u001a\u00020\u000fH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u0011\u00a8\u0006\u0012"
+    }
+    d2 = {
+        "Lcom/facebook/share/internal/ShareContentValidation$ApiValidator;",
+        "Lcom/facebook/share/internal/ShareContentValidation$Validator;",
+        "<init>",
+        "()V",
+        "Lcom/facebook/share/model/SharePhoto;",
+        "photo",
+        "Lsc3;",
+        "validate",
+        "(Lcom/facebook/share/model/SharePhoto;)V",
+        "Lcom/facebook/share/model/ShareVideoContent;",
+        "videoContent",
+        "(Lcom/facebook/share/model/ShareVideoContent;)V",
+        "Lcom/facebook/share/model/ShareMediaContent;",
+        "mediaContent",
+        "(Lcom/facebook/share/model/ShareMediaContent;)V",
+        "Lcom/facebook/share/model/ShareLinkContent;",
+        "linkContent",
+        "(Lcom/facebook/share/model/ShareLinkContent;)V",
+        "facebook-common_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public validate(Lcom/facebook/share/model/ShareLinkContent;)V
+    .registers 2
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 57
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareLinkContent;->getQuote()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/facebook/internal/Utility;->isNullOrEmpty(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_e
+
+    return-void
+
+    .line 58
+    :cond_e
+    const-string p0, "Cannot share link content with quote using the share api"
+
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/ShareMediaContent;)V
+    .registers 2
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 56
+    new-instance p0, Lcom/facebook/FacebookException;
+
+    const-string p1, "Cannot share ShareMediaContent using the share api"
+
+    invoke-direct {p0, p1}, Lcom/facebook/FacebookException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public validate(Lcom/facebook/share/model/SharePhoto;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 55
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validatePhotoForApi(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/ShareVideoContent;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareContent;->getPlaceId()Ljava/lang/String;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    invoke-static {p0}, Lcom/facebook/internal/Utility;->isNullOrEmpty(Ljava/lang/String;)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p0
+
+    .line 12
+    if-eqz p0, :cond_30
+
+    .line 13
+    .line 14
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareContent;->getPeopleIds()Ljava/util/List;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    check-cast p0, Ljava/util/Collection;
+
+    .line 19
+    .line 20
+    invoke-static {p0}, Lcom/facebook/internal/Utility;->isNullOrEmpty(Ljava/util/Collection;)Z
+
+    .line 21
+    .line 22
+    .line 23
+    move-result p0
+
+    .line 24
+    if-eqz p0, :cond_2a
+
+    .line 25
+    .line 26
+    invoke-virtual {p1}, Lcom/facebook/share/model/ShareContent;->getRef()Ljava/lang/String;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    invoke-static {p0}, Lcom/facebook/internal/Utility;->isNullOrEmpty(Ljava/lang/String;)Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result p0
+
+    .line 34
+    if-eqz p0, :cond_24
+
+    .line 35
+    .line 36
+    return-void
+
+    .line 37
+    :cond_24
+    const-string p0, "Cannot share video content with referrer URL using the share api"
+
+    .line 38
+    .line 39
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 40
+    .line 41
+    .line 42
+    return-void
+
+    .line 43
+    :cond_2a
+    const-string p0, "Cannot share video content with people IDs using the share api"
+
+    .line 44
+    .line 45
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 46
+    .line 47
+    .line 48
+    return-void
+
+    .line 49
+    :cond_30
+    const-string p0, "Cannot share video content with place IDs using the share api"
+
+    .line 50
+    .line 51
+    invoke-static {p0}, Lfj0;->f(Ljava/lang/String;)V
+
+    .line 52
+    .line 53
+    .line 54
+    return-void
+.end method
+
+###### Class com.facebook.share.internal.ShareContentValidation.StoryShareValidator (com.facebook.share.internal.ShareContentValidation$StoryShareValidator)
+.class final Lcom/facebook/share/internal/ShareContentValidation$StoryShareValidator;
+.super Lcom/facebook/share/internal/ShareContentValidation$Validator;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/facebook/share/internal/ShareContentValidation;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "StoryShareValidator"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0002\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0019\u0010\u0007\u001a\u00020\u00062\u0008\u0010\u0005\u001a\u0004\u0018\u00010\u0004H\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u0008\u00a8\u0006\t"
+    }
+    d2 = {
+        "Lcom/facebook/share/internal/ShareContentValidation$StoryShareValidator;",
+        "Lcom/facebook/share/internal/ShareContentValidation$Validator;",
+        "<init>",
+        "()V",
+        "Lcom/facebook/share/model/ShareStoryContent;",
+        "storyContent",
+        "Lsc3;",
+        "validate",
+        "(Lcom/facebook/share/model/ShareStoryContent;)V",
+        "facebook-common_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public validate(Lcom/facebook/share/model/ShareStoryContent;)V
+    .registers 3
+
+    .line 1
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validateStoryContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareStoryContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+###### Class com.facebook.share.internal.ShareContentValidation.Validator (com.facebook.share.internal.ShareContentValidation$Validator)
+.class public Lcom/facebook/share/internal/ShareContentValidation$Validator;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/facebook/share/internal/ShareContentValidation;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Validator"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000Z\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0016\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0005\u001a\u00020\u0004H\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u0008J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\n\u001a\u00020\tH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u000bJ\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\r\u001a\u00020\u000cH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u000eJ\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0010\u001a\u00020\u000fH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u0011J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0013\u001a\u00020\u0012H\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u0014J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0016\u001a\u00020\u0015H\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u0017J\u0019\u0010\u0007\u001a\u00020\u00062\u0008\u0010\u0019\u001a\u0004\u0018\u00010\u0018H\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u001aJ\u001f\u0010\u0007\u001a\u00020\u00062\u000e\u0010\u001c\u001a\n\u0012\u0002\u0008\u0003\u0012\u0002\u0008\u00030\u001bH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u001dJ\u0019\u0010\u0007\u001a\u00020\u00062\u0008\u0010\u001f\u001a\u0004\u0018\u00010\u001eH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010 \u00a8\u0006!"
+    }
+    d2 = {
+        "Lcom/facebook/share/internal/ShareContentValidation$Validator;",
+        "",
+        "<init>",
+        "()V",
+        "Lcom/facebook/share/model/ShareLinkContent;",
+        "linkContent",
+        "Lsc3;",
+        "validate",
+        "(Lcom/facebook/share/model/ShareLinkContent;)V",
+        "Lcom/facebook/share/model/SharePhotoContent;",
+        "photoContent",
+        "(Lcom/facebook/share/model/SharePhotoContent;)V",
+        "Lcom/facebook/share/model/ShareVideoContent;",
+        "videoContent",
+        "(Lcom/facebook/share/model/ShareVideoContent;)V",
+        "Lcom/facebook/share/model/ShareMediaContent;",
+        "mediaContent",
+        "(Lcom/facebook/share/model/ShareMediaContent;)V",
+        "Lcom/facebook/share/model/ShareCameraEffectContent;",
+        "cameraEffectContent",
+        "(Lcom/facebook/share/model/ShareCameraEffectContent;)V",
+        "Lcom/facebook/share/model/SharePhoto;",
+        "photo",
+        "(Lcom/facebook/share/model/SharePhoto;)V",
+        "Lcom/facebook/share/model/ShareVideo;",
+        "video",
+        "(Lcom/facebook/share/model/ShareVideo;)V",
+        "Lcom/facebook/share/model/ShareMedia;",
+        "medium",
+        "(Lcom/facebook/share/model/ShareMedia;)V",
+        "Lcom/facebook/share/model/ShareStoryContent;",
+        "storyContent",
+        "(Lcom/facebook/share/model/ShareStoryContent;)V",
+        "facebook-common_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public validate(Lcom/facebook/share/model/ShareCameraEffectContent;)V
+    .registers 2
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 13
+    sget-object p0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    invoke-static {p0, p1}, Lcom/facebook/share/internal/ShareContentValidation;->access$validateCameraEffectContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareCameraEffectContent;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/ShareLinkContent;)V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    .line 5
+    .line 6
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validateLinkContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareLinkContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/ShareMedia;)V
+    .registers 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/share/model/ShareMedia<",
+            "**>;)V"
+        }
+    .end annotation
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 16
+    invoke-static {p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->validateMedium(Lcom/facebook/share/model/ShareMedia;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/ShareMediaContent;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 12
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validateMediaContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareMediaContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/SharePhoto;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 14
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validatePhotoForNativeDialog(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/SharePhotoContent;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 10
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validatePhotoContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/SharePhotoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/ShareStoryContent;)V
+    .registers 3
+
+    .line 17
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validateStoryContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareStoryContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/ShareVideo;)V
+    .registers 3
+
+    .line 15
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validateVideo(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareVideo;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/ShareVideoContent;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 11
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validateVideoContent(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/ShareVideoContent;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    return-void
+.end method
+
+###### Class com.facebook.share.internal.ShareContentValidation.WebShareValidator (com.facebook.share.internal.ShareContentValidation$WebShareValidator)
+.class final Lcom/facebook/share/internal/ShareContentValidation$WebShareValidator;
+.super Lcom/facebook/share/internal/ShareContentValidation$Validator;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/facebook/share/internal/ShareContentValidation;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "WebShareValidator"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0002\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0005\u001a\u00020\u0004H\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u0008J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\n\u001a\u00020\tH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u000bJ\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\r\u001a\u00020\u000cH\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u000e\u00a8\u0006\u000f"
+    }
+    d2 = {
+        "Lcom/facebook/share/internal/ShareContentValidation$WebShareValidator;",
+        "Lcom/facebook/share/internal/ShareContentValidation$Validator;",
+        "<init>",
+        "()V",
+        "Lcom/facebook/share/model/ShareVideoContent;",
+        "videoContent",
+        "Lsc3;",
+        "validate",
+        "(Lcom/facebook/share/model/ShareVideoContent;)V",
+        "Lcom/facebook/share/model/ShareMediaContent;",
+        "mediaContent",
+        "(Lcom/facebook/share/model/ShareMediaContent;)V",
+        "Lcom/facebook/share/model/SharePhoto;",
+        "photo",
+        "(Lcom/facebook/share/model/SharePhoto;)V",
+        "facebook-common_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/facebook/share/internal/ShareContentValidation$Validator;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public validate(Lcom/facebook/share/model/ShareMediaContent;)V
+    .registers 2
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 12
+    new-instance p0, Lcom/facebook/FacebookException;
+
+    const-string p1, "Cannot share ShareMediaContent via web sharing dialogs"
+
+    invoke-direct {p0, p1}, Lcom/facebook/FacebookException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public validate(Lcom/facebook/share/model/SharePhoto;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 13
+    sget-object v0, Lcom/facebook/share/internal/ShareContentValidation;->INSTANCE:Lcom/facebook/share/internal/ShareContentValidation;
+
+    invoke-static {v0, p1, p0}, Lcom/facebook/share/internal/ShareContentValidation;->access$validatePhotoForWebDialog(Lcom/facebook/share/internal/ShareContentValidation;Lcom/facebook/share/model/SharePhoto;Lcom/facebook/share/internal/ShareContentValidation$Validator;)V
+
+    return-void
+.end method
+
+.method public validate(Lcom/facebook/share/model/ShareVideoContent;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance p0, Lcom/facebook/FacebookException;
+
+    .line 5
+    .line 6
+    const-string p1, "Cannot share ShareVideoContent via web sharing dialogs"
+
+    .line 7
+    .line 8
+    invoke-direct {p0, p1}, Lcom/facebook/FacebookException;-><init>(Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    throw p0
+.end method

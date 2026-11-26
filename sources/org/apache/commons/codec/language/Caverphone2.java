@@ -1,0 +1,19 @@
+package org.apache.commons.codec.language;
+
+import com.facebook.appevents.UserDataStore;
+import com.unity3d.ads.core.data.datasource.AndroidDynamicDeviceInfoDataSource;
+import com.unity3d.ads.core.domain.CommonGetHeaderBiddingToken;
+import java.util.Locale;
+
+/* JADX INFO: loaded from: classes4.dex */
+public class Caverphone2 extends AbstractCaverphone {
+    private static final String TEN_1 = "1111111111";
+
+    @Override // org.apache.commons.codec.StringEncoder
+    public String encode(String str) {
+        if (SoundexUtils.isEmpty(str)) {
+            return TEN_1;
+        }
+        return (str.toLowerCase(Locale.ENGLISH).replaceAll("[^a-z]", "").replaceAll("e$", "").replaceAll("^cough", "cou2f").replaceAll("^rough", "rou2f").replaceAll("^tough", "tou2f").replaceAll("^enough", "enou2f").replaceAll("^trough", "trou2f").replaceAll("^gn", "2n").replaceAll("mb$", "m2").replace("cq", "2q").replace("ci", "si").replace("ce", "se").replace("cy", "sy").replace("tch", "2ch").replace("c", "k").replace("q", "k").replace("x", "k").replace("v", "f").replace("dg", "2g").replace("tio", "sio").replace("tia", "sia").replace("d", "t").replace(UserDataStore.PHONE, "fh").replace("b", "p").replace("sh", "s2").replace("z", "s").replaceAll("^[aeiou]", "A").replaceAll("[aeiou]", "3").replace("j", "y").replaceAll("^y3", "Y3").replaceAll("^y", "A").replace("y", "3").replace("3gh3", "3kh3").replace("gh", "22").replace("g", "k").replaceAll("s+", "S").replaceAll("t+", "T").replaceAll("p+", "P").replaceAll("k+", "K").replaceAll("f+", "F").replaceAll("m+", "M").replaceAll("n+", "N").replace("w3", "W3").replace("wh3", "Wh3").replaceAll("w$", "3").replace("w", CommonGetHeaderBiddingToken.HB_TOKEN_VERSION).replaceAll("^h", "A").replace("h", CommonGetHeaderBiddingToken.HB_TOKEN_VERSION).replace("r3", "R3").replaceAll("r$", "3").replace(AndroidDynamicDeviceInfoDataSource.DIRECTORY_MODE_READ, CommonGetHeaderBiddingToken.HB_TOKEN_VERSION).replace("l3", "L3").replaceAll("l$", "3").replace("l", CommonGetHeaderBiddingToken.HB_TOKEN_VERSION).replace(CommonGetHeaderBiddingToken.HB_TOKEN_VERSION, "").replaceAll("3$", "A").replace("3", "") + TEN_1).substring(0, 10);
+    }
+}

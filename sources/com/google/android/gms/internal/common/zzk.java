@@ -1,0 +1,17 @@
+package com.google.android.gms.internal.common;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzk {
+    public static Object a(Class cls, String str, zzj... zzjVarArr) {
+        int length = zzjVarArr.length;
+        Class<?>[] clsArr = new Class[length];
+        Object[] objArr = new Object[length];
+        for (int i = 0; i < zzjVarArr.length; i++) {
+            zzj zzjVar = zzjVarArr[i];
+            zzjVar.getClass();
+            clsArr[i] = zzjVar.a;
+            objArr[i] = zzjVarArr[i].b;
+        }
+        return cls.getDeclaredMethod(str, clsArr).invoke(null, objArr);
+    }
+}

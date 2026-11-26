@@ -1,0 +1,5 @@
+# Exclude temporary decompiler reports and system files
+jadx-report.json
+.DS_Store
+Thumbs.db
+*.tmp

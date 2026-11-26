@@ -1,0 +1,307 @@
+###### Class com.pgl.ssdk.ces.out.PglSSConfig (com.pgl.ssdk.ces.out.PglSSConfig)
+.class public final Lcom/pgl/ssdk/ces/out/PglSSConfig;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;
+    }
+.end annotation
+
+
+# static fields
+.field public static final COLLECT_MODE_DEFAULT:I = 0x0
+
+.field public static final COLLECT_MODE_ML_MINIMIZE:I = 0x1
+
+.field public static final CUSTOMINFO_KEY_ADS_URL_BACKUP:Ljava/lang/String; = "key_ads_url_backup"
+
+.field public static final CUSTOMINFO_KEY_ALLOWED_FIELDS:Ljava/lang/String; = "fields_allowed"
+
+.field public static final CUSTOMINFO_KEY_CHECKCLAZZ:Ljava/lang/String; = "check_clz"
+
+.field public static final CUSTOMINFO_KEY_IPV6:Ljava/lang/String; = "key_ipv6"
+
+.field public static final CUSTOMINFO_KEY_SEC_CONFIG_STR:Ljava/lang/String; = "sec_config"
+
+.field public static final CUSTOMINFO_KEY_TARGET_IDC:Ljava/lang/String; = "target-idc"
+
+.field public static final CUSTOMINFO_KEY_TRANSFER_HOST:Ljava/lang/String; = "key_transfer_host"
+
+.field public static final OVREGION_TYPE_SG:I = 0x2
+
+.field public static final OVREGION_TYPE_UNKNOWN:I = -0x1
+
+.field public static final OVREGION_TYPE_VA:I = 0x1
+
+
+# instance fields
+.field private a:Ljava/lang/String;
+
+.field private final b:I
+
+.field private final c:I
+
+.field private d:Ljava/lang/String;
+
+.field private e:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private f:Lcom/pgl/ssdk/ces/out/PglSSCallBack;
+
+
+# direct methods
+.method private constructor <init>(Ljava/lang/String;IILjava/lang/String;)V
+    .registers 5
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->a:Ljava/lang/String;
+
+    iput p2, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->b:I
+
+    iput p3, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->c:I
+
+    iput-object p4, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->d:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/String;IILjava/lang/String;Lcom/pgl/ssdk/ces/out/PglSSConfig$1;)V
+    .registers 6
+
+    .line 2
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/pgl/ssdk/ces/out/PglSSConfig;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static builder()Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;
+    .registers 1
+
+    new-instance v0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;
+
+    invoke-direct {v0}, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;-><init>()V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public getAdSdkVersion()Ljava/lang/String;
+    .registers 1
+
+    iget-object p0, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->d:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public getAppId()Ljava/lang/String;
+    .registers 1
+
+    iget-object p0, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->a:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public getCallBack()Lcom/pgl/ssdk/ces/out/PglSSCallBack;
+    .registers 1
+
+    iget-object p0, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->f:Lcom/pgl/ssdk/ces/out/PglSSCallBack;
+
+    return-object p0
+.end method
+
+.method public getCollectMode()I
+    .registers 1
+
+    iget p0, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->c:I
+
+    return p0
+.end method
+
+.method public getCustomInfo()Ljava/util/Map;
+    .registers 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object p0, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->e:Ljava/util/Map;
+
+    return-object p0
+.end method
+
+.method public getOVRegionType()I
+    .registers 1
+
+    iget p0, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->b:I
+
+    return p0
+.end method
+
+.method public setCallBack(Lcom/pgl/ssdk/ces/out/PglSSCallBack;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->f:Lcom/pgl/ssdk/ces/out/PglSSCallBack;
+
+    return-void
+.end method
+
+.method public setCustomInfo(Ljava/util/Map;)V
+    .registers 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig;->e:Ljava/util/Map;
+
+    return-void
+.end method
+
+###### Class com.pgl.ssdk.ces.out.PglSSConfig.AnonymousClass1 (com.pgl.ssdk.ces.out.PglSSConfig$1)
+.class synthetic Lcom/pgl/ssdk/ces/out/PglSSConfig$1;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/pgl/ssdk/ces/out/PglSSConfig;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1009
+    name = null
+.end annotation
+
+###### Class com.pgl.ssdk.ces.out.PglSSConfig.Builder (com.pgl.ssdk.ces.out.PglSSConfig$Builder)
+.class public Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/pgl/ssdk/ces/out/PglSSConfig;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Builder"
+.end annotation
+
+
+# instance fields
+.field private a:Ljava/lang/String;
+
+.field private b:I
+
+.field private c:I
+
+.field private d:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, -0x1
+
+    iput v0, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->b:I
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->c:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public build()Lcom/pgl/ssdk/ces/out/PglSSConfig;
+    .registers 7
+
+    iget-object v0, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->a:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_a
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_a
+    new-instance v0, Lcom/pgl/ssdk/ces/out/PglSSConfig;
+
+    iget-object v1, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->a:Ljava/lang/String;
+
+    iget v2, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->b:I
+
+    iget v3, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->c:I
+
+    iget-object v4, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->d:Ljava/lang/String;
+
+    const/4 v5, 0x0
+
+    invoke-direct/range {v0 .. v5}, Lcom/pgl/ssdk/ces/out/PglSSConfig;-><init>(Ljava/lang/String;IILjava/lang/String;Lcom/pgl/ssdk/ces/out/PglSSConfig$1;)V
+
+    return-object v0
+.end method
+
+.method public setAdsdkVersion(Ljava/lang/String;)Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;
+    .registers 2
+
+    iput-object p1, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->d:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public setAppId(Ljava/lang/String;)Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;
+    .registers 2
+
+    iput-object p1, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->a:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public setCollectMode(I)Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;
+    .registers 2
+
+    iput p1, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->c:I
+
+    return-object p0
+.end method
+
+.method public setOVRegionType(I)Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;
+    .registers 2
+
+    iput p1, p0, Lcom/pgl/ssdk/ces/out/PglSSConfig$Builder;->b:I
+
+    return-object p0
+.end method

@@ -1,0 +1,60 @@
+###### Class defpackage.xp1 (xp1)
+.class public final Lxp1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static a(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/protobuf/MapFieldLite;
+    .registers 3
+
+    .line 1
+    check-cast p0, Lcom/google/protobuf/MapFieldLite;
+
+    .line 2
+    .line 3
+    check-cast p1, Lcom/google/protobuf/MapFieldLite;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Ljava/util/AbstractMap;->isEmpty()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    if-nez v0, :cond_17
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Lcom/google/protobuf/MapFieldLite;->isMutable()Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    if-nez v0, :cond_14
+
+    .line 16
+    .line 17
+    invoke-virtual {p0}, Lcom/google/protobuf/MapFieldLite;->mutableCopy()Lcom/google/protobuf/MapFieldLite;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p0
+
+    .line 21
+    :cond_14
+    invoke-virtual {p0, p1}, Lcom/google/protobuf/MapFieldLite;->mergeFrom(Lcom/google/protobuf/MapFieldLite;)V
+
+    .line 22
+    .line 23
+    .line 24
+    :cond_17
+    return-object p0
+.end method

@@ -1,0 +1,313 @@
+###### Class com.apm.insight.i.a (com.apm.insight.i.a)
+.class public Lcom/apm/insight/i/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field private static volatile a:Ljava/util/UUID; = null
+
+.field private static b:Ljava/lang/String; = ""
+
+
+# direct methods
+.method private constructor <init>(Landroid/content/Context;)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object p0, Lcom/apm/insight/i/a;->a:Ljava/util/UUID;
+
+    .line 5
+    .line 6
+    if-nez p0, :cond_53
+
+    .line 7
+    .line 8
+    const-class p0, Lcom/apm/insight/i/a;
+
+    .line 9
+    .line 10
+    monitor-enter p0
+
+    .line 11
+    :try_start_a
+    sget-object v0, Lcom/apm/insight/i/a;->a:Ljava/util/UUID;
+
+    .line 12
+    .line 13
+    if-nez v0, :cond_4f
+
+    .line 14
+    .line 15
+    invoke-static {}, Lcom/apm/insight/runtime/o;->a()Lcom/apm/insight/runtime/o;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    invoke-virtual {v0}, Lcom/apm/insight/runtime/o;->c()Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    if-eqz v0, :cond_21
+
+    .line 24
+    .line 25
+    invoke-static {v0}, Ljava/util/UUID;->fromString(Ljava/lang/String;)Ljava/util/UUID;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    sput-object p1, Lcom/apm/insight/i/a;->a:Ljava/util/UUID;
+    :try_end_1e
+    .catchall {:try_start_a .. :try_end_1e} :catchall_1f
+
+    .line 30
+    .line 31
+    goto :goto_4f
+
+    .line 32
+    :catchall_1f
+    move-exception p1
+
+    .line 33
+    goto :goto_51
+
+    .line 34
+    :cond_21
+    :try_start_21
+    invoke-virtual {p1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p1
+
+    .line 38
+    const-string v0, "android_id"
+
+    .line 39
+    .line 40
+    invoke-static {p1, v0}, Landroid/provider/Settings$Secure;->getString(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p1
+    :try_end_2b
+    .catchall {:try_start_21 .. :try_end_2b} :catchall_2c
+
+    .line 44
+    goto :goto_2d
+
+    .line 45
+    :catchall_2c
+    const/4 p1, 0x0
+
+    .line 46
+    :goto_2d
+    if-eqz p1, :cond_3c
+
+    .line 47
+    .line 48
+    :try_start_2f
+    const-string v0, "utf8"
+
+    .line 49
+    .line 50
+    invoke-virtual {p1, v0}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p1
+
+    .line 54
+    invoke-static {p1}, Ljava/util/UUID;->nameUUIDFromBytes([B)Ljava/util/UUID;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p1
+
+    .line 58
+    sput-object p1, Lcom/apm/insight/i/a;->a:Ljava/util/UUID;
+
+    .line 59
+    .line 60
+    goto :goto_42
+
+    .line 61
+    :cond_3c
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p1
+
+    .line 65
+    sput-object p1, Lcom/apm/insight/i/a;->a:Ljava/util/UUID;
+    :try_end_42
+    .catchall {:try_start_2f .. :try_end_42} :catchall_42
+
+    .line 66
+    .line 67
+    :catchall_42
+    :goto_42
+    :try_start_42
+    invoke-static {}, Lcom/apm/insight/runtime/o;->a()Lcom/apm/insight/runtime/o;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object p1
+
+    .line 71
+    sget-object v0, Lcom/apm/insight/i/a;->a:Ljava/util/UUID;
+
+    .line 72
+    .line 73
+    invoke-virtual {v0}, Ljava/util/UUID;->toString()Ljava/lang/String;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v0
+
+    .line 77
+    invoke-virtual {p1, v0}, Lcom/apm/insight/runtime/o;->b(Ljava/lang/String;)V
+    :try_end_4f
+    .catchall {:try_start_42 .. :try_end_4f} :catchall_4f
+
+    .line 78
+    .line 79
+    .line 80
+    :catchall_4f
+    :cond_4f
+    :goto_4f
+    :try_start_4f
+    monitor-exit p0
+
+    .line 81
+    goto :goto_53
+
+    .line 82
+    :goto_51
+    monitor-exit p0
+    :try_end_52
+    .catchall {:try_start_4f .. :try_end_52} :catchall_1f
+
+    .line 83
+    throw p1
+
+    .line 84
+    :cond_53
+    :goto_53
+    return-void
+.end method
+
+.method public static declared-synchronized a(Landroid/content/Context;)Ljava/lang/String;
+    .registers 3
+
+    .line 1
+    const-class v0, Lcom/apm/insight/i/a;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_3
+    sget-object v1, Lcom/apm/insight/i/a;->b:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v1
+
+    .line 10
+    if-eqz v1, :cond_1d
+
+    .line 11
+    .line 12
+    new-instance v1, Lcom/apm/insight/i/a;
+
+    .line 13
+    .line 14
+    invoke-direct {v1, p0}, Lcom/apm/insight/i/a;-><init>(Landroid/content/Context;)V
+
+    .line 15
+    .line 16
+    .line 17
+    sget-object p0, Lcom/apm/insight/i/a;->a:Ljava/util/UUID;
+
+    .line 18
+    .line 19
+    if-eqz p0, :cond_1d
+
+    .line 20
+    .line 21
+    invoke-virtual {p0}, Ljava/util/UUID;->toString()Ljava/lang/String;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
+
+    .line 25
+    sput-object p0, Lcom/apm/insight/i/a;->b:Ljava/lang/String;
+
+    .line 26
+    .line 27
+    goto :goto_1d
+
+    .line 28
+    :catchall_1b
+    move-exception p0
+
+    .line 29
+    goto :goto_21
+
+    .line 30
+    :cond_1d
+    :goto_1d
+    sget-object p0, Lcom/apm/insight/i/a;->b:Ljava/lang/String;
+    :try_end_1f
+    .catchall {:try_start_3 .. :try_end_1f} :catchall_1b
+
+    .line 31
+    .line 32
+    monitor-exit v0
+
+    .line 33
+    return-object p0
+
+    .line 34
+    :goto_21
+    :try_start_21
+    monitor-exit v0
+    :try_end_22
+    .catchall {:try_start_21 .. :try_end_22} :catchall_1b
+
+    .line 35
+    throw p0
+.end method

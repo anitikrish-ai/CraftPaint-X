@@ -1,0 +1,26 @@
+###### Class com.google.android.gms.internal.ads.zzfve (com.google.android.gms.internal.ads.zzfve)
+.class public final Lcom/google/android/gms/internal/ads/zzfve;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:Lcom/google/android/gms/ads/AdFormat;
+
+.field public c:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Lcom/google/android/gms/ads/AdFormat;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzfve;->a:Ljava/lang/String;
+
+    iput-object p2, p0, Lcom/google/android/gms/internal/ads/zzfve;->b:Lcom/google/android/gms/ads/AdFormat;
+
+    return-void
+.end method

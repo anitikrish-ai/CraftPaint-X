@@ -1,0 +1,33 @@
+package com.applovin.impl;
+
+import com.pubmatic.sdk.video.POBVastError;
+
+/* JADX INFO: loaded from: classes.dex */
+public enum a8 {
+    UNSPECIFIED(-1),
+    RESOURCE_REJECTED(1),
+    API_FRAMEWORK_OR_LANGUAGE_TYPE_NOT_SUPPORTED(2),
+    FAILED_TO_LOAD_RESOURCE(3),
+    XML_PARSING(100),
+    GENERAL_WRAPPER_ERROR(300),
+    TIMED_OUT(POBVastError.WRAPPER_TIMEOUT),
+    WRAPPER_LIMIT_REACHED(POBVastError.WRAPPER_THRESHOLD),
+    NO_WRAPPER_RESPONSE(POBVastError.NO_VAST_RESPONSE),
+    GENERAL_LINEAR_ERROR(400),
+    NO_MEDIA_FILE_PROVIDED(401),
+    MEDIA_FILE_TIMEOUT(402),
+    MEDIA_FILE_ERROR(405),
+    GENERAL_COMPANION_AD_ERROR(POBVastError.GENERAL_COMPANION_AD_ERROR),
+    UNABLE_TO_FETCH_COMPANION_AD_RESOURCE(POBVastError.NO_COMPANION_AD_ERROR),
+    CAN_NOT_FIND_COMPANION_AD_RESOURCE(POBVastError.NO_SUPPORTED_COMPANION_AD_RESOURCE);
+
+    private final int a;
+
+    a8(int i) {
+        this.a = i;
+    }
+
+    public int b() {
+        return this.a;
+    }
+}

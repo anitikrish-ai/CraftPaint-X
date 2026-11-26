@@ -1,0 +1,9 @@
+package com.google.android.gms.internal.ads;
+
+import android.content.Context;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzfxw {
+    public static final zzfxw b = new zzfxw();
+    public Context a;
+}

@@ -1,0 +1,1964 @@
+###### Class gatewayprotocol.v1.InitializationRequestKt (gatewayprotocol.v1.InitializationRequestKt)
+.class public final Lgatewayprotocol/v1/InitializationRequestKt;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lgatewayprotocol/v1/InitializationRequestKt$Dsl;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\u0008\u00c6\u0002\u0018\u00002\u00020\u0001:\u0001\u0003B\u0007\u0008\u0002\u00a2\u0006\u0002\u0010\u0002\u00a8\u0006\u0004"
+    }
+    d2 = {
+        "Lgatewayprotocol/v1/InitializationRequestKt;",
+        "",
+        "()V",
+        "Dsl",
+        "unity-ads_defaultRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lgatewayprotocol/v1/InitializationRequestKt;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lgatewayprotocol/v1/InitializationRequestKt;
+
+    invoke-direct {v0}, Lgatewayprotocol/v1/InitializationRequestKt;-><init>()V
+
+    sput-object v0, Lgatewayprotocol/v1/InitializationRequestKt;->INSTANCE:Lgatewayprotocol/v1/InitializationRequestKt;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+###### Class gatewayprotocol.v1.InitializationRequestKt.Dsl (gatewayprotocol.v1.InitializationRequestKt$Dsl)
+.class public final Lgatewayprotocol/v1/InitializationRequestKt$Dsl;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lgatewayprotocol/v1/InitializationRequestKt;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Dsl"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lgatewayprotocol/v1/InitializationRequestKt$Dsl$Companion;,
+        Lgatewayprotocol/v1/InitializationRequestKt$Dsl$ExtrasProxy;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000`\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u000b\n\u0002\u0008\u001b\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0002\u0008\n\n\u0002\u0010$\n\u0002\u0008\u000c\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0018\u0002\n\u0002\u0008\u0019\n\u0002\u0018\u0002\n\u0002\u0008\u001e\n\u0002\u0018\u0002\n\u0002\u0008\u000b\u0008\u0007\u0018\u0000 \u008a\u00012\u00020\u0001:\u0004\u008a\u0001\u008b\u0001B\u0011\u0008\u0002\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u00a2\u0006\u0004\u0008\u0004\u0010\u0005J\u000f\u0010\u0007\u001a\u00020\u0006H\u0001\u00a2\u0006\u0004\u0008\u0007\u0010\u0008J\r\u0010\n\u001a\u00020\t\u00a2\u0006\u0004\u0008\n\u0010\u000bJ\r\u0010\r\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\r\u0010\u000eJ\r\u0010\u000f\u001a\u00020\t\u00a2\u0006\u0004\u0008\u000f\u0010\u000bJ\r\u0010\u0010\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\u0010\u0010\u000eJ\r\u0010\u0011\u001a\u00020\t\u00a2\u0006\u0004\u0008\u0011\u0010\u000bJ\r\u0010\u0012\u001a\u00020\t\u00a2\u0006\u0004\u0008\u0012\u0010\u000bJ\r\u0010\u0013\u001a\u00020\t\u00a2\u0006\u0004\u0008\u0013\u0010\u000bJ\r\u0010\u0014\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\u0014\u0010\u000eJ\r\u0010\u0015\u001a\u00020\t\u00a2\u0006\u0004\u0008\u0015\u0010\u000bJ\r\u0010\u0016\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\u0016\u0010\u000eJ\r\u0010\u0017\u001a\u00020\t\u00a2\u0006\u0004\u0008\u0017\u0010\u000bJ\r\u0010\u0018\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\u0018\u0010\u000eJ\r\u0010\u0019\u001a\u00020\t\u00a2\u0006\u0004\u0008\u0019\u0010\u000bJ\r\u0010\u001a\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\u001a\u0010\u000eJ\r\u0010\u001b\u001a\u00020\t\u00a2\u0006\u0004\u0008\u001b\u0010\u000bJ\r\u0010\u001c\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\u001c\u0010\u000eJ\r\u0010\u001d\u001a\u00020\t\u00a2\u0006\u0004\u0008\u001d\u0010\u000bJ\r\u0010\u001e\u001a\u00020\t\u00a2\u0006\u0004\u0008\u001e\u0010\u000bJ\r\u0010\u001f\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\u001f\u0010\u000eJ\r\u0010 \u001a\u00020\t\u00a2\u0006\u0004\u0008 \u0010\u000bJ\r\u0010!\u001a\u00020\u000c\u00a2\u0006\u0004\u0008!\u0010\u000eJ\r\u0010\"\u001a\u00020\t\u00a2\u0006\u0004\u0008\"\u0010\u000bJ\r\u0010#\u001a\u00020\u000c\u00a2\u0006\u0004\u0008#\u0010\u000eJ\r\u0010$\u001a\u00020\t\u00a2\u0006\u0004\u0008$\u0010\u000bJ\r\u0010%\u001a\u00020\u000c\u00a2\u0006\u0004\u0008%\u0010\u000eJ\r\u0010&\u001a\u00020\t\u00a2\u0006\u0004\u0008&\u0010\u000bJ\r\u0010\'\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\'\u0010\u000eJ5\u0010/\u001a\u00020\t*\u0014\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020*0(2\u0006\u0010+\u001a\u00020)2\u0006\u0010,\u001a\u00020)H\u0007\u00a2\u0006\u0004\u0008-\u0010.J6\u00101\u001a\u00020\t*\u0014\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020*0(2\u0006\u0010+\u001a\u00020)2\u0006\u0010,\u001a\u00020)H\u0087\n\u00a2\u0006\u0004\u00080\u0010.J-\u00104\u001a\u00020\t*\u0014\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020*0(2\u0006\u0010+\u001a\u00020)H\u0007\u00a2\u0006\u0004\u00082\u00103J9\u00109\u001a\u00020\t*\u0014\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020*0(2\u0012\u00106\u001a\u000e\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020)05H\u0007\u00a2\u0006\u0004\u00087\u00108J%\u0010<\u001a\u00020\t*\u0014\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020*0(H\u0007\u00a2\u0006\u0004\u0008:\u0010;J\r\u0010=\u001a\u00020\t\u00a2\u0006\u0004\u0008=\u0010\u000bJ\r\u0010>\u001a\u00020\u000c\u00a2\u0006\u0004\u0008>\u0010\u000eJ\r\u0010?\u001a\u00020\t\u00a2\u0006\u0004\u0008?\u0010\u000bJ\r\u0010@\u001a\u00020\u000c\u00a2\u0006\u0004\u0008@\u0010\u000eR\u0014\u0010\u0003\u001a\u00020\u00028\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008\u0003\u0010AR$\u0010G\u001a\u00020B2\u0006\u0010,\u001a\u00020B8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008C\u0010D\"\u0004\u0008E\u0010FR$\u0010M\u001a\u00020H2\u0006\u0010,\u001a\u00020H8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008I\u0010J\"\u0004\u0008K\u0010LR$\u0010R\u001a\u00020)2\u0006\u0010,\u001a\u00020)8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008N\u0010O\"\u0004\u0008P\u0010QR$\u0010U\u001a\u00020H2\u0006\u0010,\u001a\u00020H8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008S\u0010J\"\u0004\u0008T\u0010LR$\u0010X\u001a\u00020H2\u0006\u0010,\u001a\u00020H8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008V\u0010J\"\u0004\u0008W\u0010LR$\u0010[\u001a\u00020)2\u0006\u0010,\u001a\u00020)8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008Y\u0010O\"\u0004\u0008Z\u0010QR$\u0010^\u001a\u00020H2\u0006\u0010,\u001a\u00020H8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008\\\u0010J\"\u0004\u0008]\u0010LR$\u0010a\u001a\u00020)2\u0006\u0010,\u001a\u00020)8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008_\u0010O\"\u0004\u0008`\u0010QR$\u0010g\u001a\u00020b2\u0006\u0010,\u001a\u00020b8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008c\u0010d\"\u0004\u0008e\u0010fR$\u0010k\u001a\u00020\u000c2\u0006\u0010,\u001a\u00020\u000c8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008h\u0010\u000e\"\u0004\u0008i\u0010jR$\u0010n\u001a\u00020)2\u0006\u0010,\u001a\u00020)8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008l\u0010O\"\u0004\u0008m\u0010QR$\u0010q\u001a\u00020H2\u0006\u0010,\u001a\u00020H8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008o\u0010J\"\u0004\u0008p\u0010LR$\u0010t\u001a\u00020H2\u0006\u0010,\u001a\u00020H8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008r\u0010J\"\u0004\u0008s\u0010LR$\u0010w\u001a\u00020H2\u0006\u0010,\u001a\u00020H8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008u\u0010J\"\u0004\u0008v\u0010LR$\u0010z\u001a\u00020)2\u0006\u0010,\u001a\u00020)8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008x\u0010O\"\u0004\u0008y\u0010QR#\u0010}\u001a\u0014\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020*0(8G\u00a2\u0006\u0006\u001a\u0004\u0008{\u0010|R%\u0010\u0080\u0001\u001a\u00020)2\u0006\u0010,\u001a\u00020)8G@GX\u0086\u000e\u00a2\u0006\u000c\u001a\u0004\u0008~\u0010O\"\u0004\u0008\u007f\u0010QR+\u0010\u0086\u0001\u001a\u00030\u0081\u00012\u0007\u0010,\u001a\u00030\u0081\u00018G@GX\u0086\u000e\u00a2\u0006\u0010\u001a\u0006\u0008\u0082\u0001\u0010\u0083\u0001\"\u0006\u0008\u0084\u0001\u0010\u0085\u0001R\u001b\u0010\u0089\u0001\u001a\u0005\u0018\u00010\u0081\u0001*\u00020\u00008F\u00a2\u0006\u0008\u001a\u0006\u0008\u0087\u0001\u0010\u0088\u0001\u00a8\u0006\u008c\u0001"
+    }
+    d2 = {
+        "Lgatewayprotocol/v1/InitializationRequestKt$Dsl;",
+        "",
+        "Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;",
+        "_builder",
+        "<init>",
+        "(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;)V",
+        "Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest;",
+        "_build",
+        "()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest;",
+        "Lsc3;",
+        "clearClientInfo",
+        "()V",
+        "",
+        "hasClientInfo",
+        "()Z",
+        "clearPrivacy",
+        "hasPrivacy",
+        "clearIdfi",
+        "clearSessionId",
+        "clearCache",
+        "hasCache",
+        "clearLegacyFlowUserConsent",
+        "hasLegacyFlowUserConsent",
+        "clearAuid",
+        "hasAuid",
+        "clearAnalyticsUserId",
+        "hasAnalyticsUserId",
+        "clearDeviceInfo",
+        "hasDeviceInfo",
+        "clearIsFirstInit",
+        "clearAuidString",
+        "hasAuidString",
+        "clearUadsInitBlob",
+        "hasUadsInitBlob",
+        "clearUnityInstallationId",
+        "hasUnityInstallationId",
+        "clearUnityMegaSessionId",
+        "hasUnityMegaSessionId",
+        "clearExternalUserIdentifier",
+        "hasExternalUserIdentifier",
+        "Lcom/google/protobuf/kotlin/DslMap;",
+        "",
+        "Lgatewayprotocol/v1/InitializationRequestKt$Dsl$ExtrasProxy;",
+        "key",
+        "value",
+        "putExtras",
+        "(Lcom/google/protobuf/kotlin/DslMap;Ljava/lang/String;Ljava/lang/String;)V",
+        "put",
+        "setExtras",
+        "set",
+        "removeExtras",
+        "(Lcom/google/protobuf/kotlin/DslMap;Ljava/lang/String;)V",
+        "remove",
+        "",
+        "map",
+        "putAllExtras",
+        "(Lcom/google/protobuf/kotlin/DslMap;Ljava/util/Map;)V",
+        "putAll",
+        "clearExtras",
+        "(Lcom/google/protobuf/kotlin/DslMap;)V",
+        "clear",
+        "clearUnityBuildGuid",
+        "hasUnityBuildGuid",
+        "clearInstallReferrer",
+        "hasInstallReferrer",
+        "Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;",
+        "Lgatewayprotocol/v1/ClientInfoOuterClass$ClientInfo;",
+        "getClientInfo",
+        "()Lgatewayprotocol/v1/ClientInfoOuterClass$ClientInfo;",
+        "setClientInfo",
+        "(Lgatewayprotocol/v1/ClientInfoOuterClass$ClientInfo;)V",
+        "clientInfo",
+        "Lcom/google/protobuf/ByteString;",
+        "getPrivacy",
+        "()Lcom/google/protobuf/ByteString;",
+        "setPrivacy",
+        "(Lcom/google/protobuf/ByteString;)V",
+        "privacy",
+        "getIdfi",
+        "()Ljava/lang/String;",
+        "setIdfi",
+        "(Ljava/lang/String;)V",
+        "idfi",
+        "getSessionId",
+        "setSessionId",
+        "sessionId",
+        "getCache",
+        "setCache",
+        "cache",
+        "getLegacyFlowUserConsent",
+        "setLegacyFlowUserConsent",
+        "legacyFlowUserConsent",
+        "getAuid",
+        "setAuid",
+        "auid",
+        "getAnalyticsUserId",
+        "setAnalyticsUserId",
+        "analyticsUserId",
+        "Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationDeviceInfo;",
+        "getDeviceInfo",
+        "()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationDeviceInfo;",
+        "setDeviceInfo",
+        "(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationDeviceInfo;)V",
+        "deviceInfo",
+        "getIsFirstInit",
+        "setIsFirstInit",
+        "(Z)V",
+        "isFirstInit",
+        "getAuidString",
+        "setAuidString",
+        "auidString",
+        "getUadsInitBlob",
+        "setUadsInitBlob",
+        "uadsInitBlob",
+        "getUnityInstallationId",
+        "setUnityInstallationId",
+        "unityInstallationId",
+        "getUnityMegaSessionId",
+        "setUnityMegaSessionId",
+        "unityMegaSessionId",
+        "getExternalUserIdentifier",
+        "setExternalUserIdentifier",
+        "externalUserIdentifier",
+        "getExtrasMap",
+        "()Lcom/google/protobuf/kotlin/DslMap;",
+        "extras",
+        "getUnityBuildGuid",
+        "setUnityBuildGuid",
+        "unityBuildGuid",
+        "Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;",
+        "getInstallReferrer",
+        "()Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;",
+        "setInstallReferrer",
+        "(Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;)V",
+        "installReferrer",
+        "getInstallReferrerOrNull",
+        "(Lgatewayprotocol/v1/InitializationRequestKt$Dsl;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;",
+        "installReferrerOrNull",
+        "Companion",
+        "ExtrasProxy",
+        "unity-ads_defaultRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lgatewayprotocol/v1/InitializationRequestKt$Dsl$Companion;
+
+
+# instance fields
+.field private final _builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl$Companion;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lgatewayprotocol/v1/InitializationRequestKt$Dsl$Companion;-><init>(Lsc0;)V
+
+    sput-object v0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->Companion:Lgatewayprotocol/v1/InitializationRequestKt$Dsl$Companion;
+
+    return-void
+.end method
+
+.method private constructor <init>(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;)V
+    .registers 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;Lsc0;)V
+    .registers 3
+
+    .line 7
+    invoke-direct {p0, p1}, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;-><init>(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic _build()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$Builder;->build()Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    check-cast p0, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest;
+
+    .line 11
+    .line 12
+    return-object p0
+.end method
+
+.method public final clearAnalyticsUserId()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearAnalyticsUserId()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearAuid()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearAuid()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearAuidString()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearAuidString()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearCache()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearCache()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearClientInfo()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearClientInfo()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearDeviceInfo()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearDeviceInfo()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearExternalUserIdentifier()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearExternalUserIdentifier()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final synthetic clearExtras(Lcom/google/protobuf/kotlin/DslMap;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearExtras()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final clearIdfi()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearIdfi()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearInstallReferrer()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearInstallReferrer()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearIsFirstInit()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearIsFirstInit()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearLegacyFlowUserConsent()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearLegacyFlowUserConsent()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearPrivacy()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearPrivacy()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearSessionId()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearSessionId()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearUadsInitBlob()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearUadsInitBlob()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearUnityBuildGuid()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearUnityBuildGuid()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearUnityInstallationId()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearUnityInstallationId()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final clearUnityMegaSessionId()V
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->clearUnityMegaSessionId()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final getAnalyticsUserId()Ljava/lang/String;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getAnalyticsUserId()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getAuid()Lcom/google/protobuf/ByteString;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getAuid()Lcom/google/protobuf/ByteString;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getAuidString()Ljava/lang/String;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getAuidString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getCache()Lcom/google/protobuf/ByteString;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getCache()Lcom/google/protobuf/ByteString;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getClientInfo()Lgatewayprotocol/v1/ClientInfoOuterClass$ClientInfo;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getClientInfo()Lgatewayprotocol/v1/ClientInfoOuterClass$ClientInfo;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getDeviceInfo()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationDeviceInfo;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getDeviceInfo()Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationDeviceInfo;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getExternalUserIdentifier()Ljava/lang/String;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getExternalUserIdentifier()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final synthetic getExtrasMap()Lcom/google/protobuf/kotlin/DslMap;
+    .registers 2
+
+    .line 1
+    new-instance v0, Lcom/google/protobuf/kotlin/DslMap;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getExtrasMap()Ljava/util/Map;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-direct {v0, p0}, Lcom/google/protobuf/kotlin/DslMap;-><init>(Ljava/util/Map;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-object v0
+.end method
+
+.method public final getIdfi()Ljava/lang/String;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getIdfi()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getInstallReferrer()Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getInstallReferrer()Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getInstallReferrerOrNull(Lgatewayprotocol/v1/InitializationRequestKt$Dsl;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p1, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-static {p0}, Lgatewayprotocol/v1/InitializationRequestKtKt;->getInstallReferrerOrNull(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequestOrBuilder;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    return-object p0
+.end method
+
+.method public final getIsFirstInit()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getIsFirstInit()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final getLegacyFlowUserConsent()Ljava/lang/String;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getLegacyFlowUserConsent()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getPrivacy()Lcom/google/protobuf/ByteString;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getPrivacy()Lcom/google/protobuf/ByteString;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getSessionId()Lcom/google/protobuf/ByteString;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getSessionId()Lcom/google/protobuf/ByteString;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getUadsInitBlob()Lcom/google/protobuf/ByteString;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getUadsInitBlob()Lcom/google/protobuf/ByteString;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getUnityBuildGuid()Ljava/lang/String;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getUnityBuildGuid()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getUnityInstallationId()Lcom/google/protobuf/ByteString;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getUnityInstallationId()Lcom/google/protobuf/ByteString;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getUnityMegaSessionId()Lcom/google/protobuf/ByteString;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->getUnityMegaSessionId()Lcom/google/protobuf/ByteString;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final hasAnalyticsUserId()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasAnalyticsUserId()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasAuid()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasAuid()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasAuidString()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasAuidString()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasCache()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasCache()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasClientInfo()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasClientInfo()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasDeviceInfo()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasDeviceInfo()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasExternalUserIdentifier()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasExternalUserIdentifier()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasInstallReferrer()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasInstallReferrer()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasLegacyFlowUserConsent()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasLegacyFlowUserConsent()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasPrivacy()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasPrivacy()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasUadsInitBlob()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasUadsInitBlob()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasUnityBuildGuid()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasUnityBuildGuid()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasUnityInstallationId()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasUnityInstallationId()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasUnityMegaSessionId()Z
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->hasUnityMegaSessionId()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final synthetic putAllExtras(Lcom/google/protobuf/kotlin/DslMap;Ljava/util/Map;)V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p2}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->putAllExtras(Ljava/util/Map;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final putExtras(Lcom/google/protobuf/kotlin/DslMap;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/protobuf/kotlin/DslMap<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lgatewayprotocol/v1/InitializationRequestKt$Dsl$ExtrasProxy;",
+            ">;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 11
+    .line 12
+    invoke-virtual {p0, p2, p3}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->putExtras(Ljava/lang/String;Ljava/lang/String;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final synthetic removeExtras(Lcom/google/protobuf/kotlin/DslMap;Ljava/lang/String;)V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p2}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->removeExtras(Ljava/lang/String;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final setAnalyticsUserId(Ljava/lang/String;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setAnalyticsUserId(Ljava/lang/String;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setAuid(Lcom/google/protobuf/ByteString;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setAuid(Lcom/google/protobuf/ByteString;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setAuidString(Ljava/lang/String;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setAuidString(Ljava/lang/String;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setCache(Lcom/google/protobuf/ByteString;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setCache(Lcom/google/protobuf/ByteString;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setClientInfo(Lgatewayprotocol/v1/ClientInfoOuterClass$ClientInfo;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setClientInfo(Lgatewayprotocol/v1/ClientInfoOuterClass$ClientInfo;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setDeviceInfo(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationDeviceInfo;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setDeviceInfo(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationDeviceInfo;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setExternalUserIdentifier(Ljava/lang/String;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setExternalUserIdentifier(Ljava/lang/String;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final synthetic setExtras(Lcom/google/protobuf/kotlin/DslMap;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/protobuf/kotlin/DslMap<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lgatewayprotocol/v1/InitializationRequestKt$Dsl$ExtrasProxy;",
+            ">;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p0, p1, p2, p3}, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->putExtras(Lcom/google/protobuf/kotlin/DslMap;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public final setIdfi(Ljava/lang/String;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setIdfi(Ljava/lang/String;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setInstallReferrer(Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setInstallReferrer(Lgatewayprotocol/v1/InitializationRequestOuterClass$InstallReferrer;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setIsFirstInit(Z)V
+    .registers 2
+
+    .line 1
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setIsFirstInit(Z)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final setLegacyFlowUserConsent(Ljava/lang/String;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setLegacyFlowUserConsent(Ljava/lang/String;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setPrivacy(Lcom/google/protobuf/ByteString;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setPrivacy(Lcom/google/protobuf/ByteString;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setSessionId(Lcom/google/protobuf/ByteString;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setSessionId(Lcom/google/protobuf/ByteString;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setUadsInitBlob(Lcom/google/protobuf/ByteString;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setUadsInitBlob(Lcom/google/protobuf/ByteString;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setUnityBuildGuid(Ljava/lang/String;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setUnityBuildGuid(Ljava/lang/String;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setUnityInstallationId(Lcom/google/protobuf/ByteString;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setUnityInstallationId(Lcom/google/protobuf/ByteString;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setUnityMegaSessionId(Lcom/google/protobuf/ByteString;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;->_builder:Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;->setUnityMegaSessionId(Lcom/google/protobuf/ByteString;)Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+###### Class gatewayprotocol.v1.InitializationRequestKt.Dsl.Companion (gatewayprotocol.v1.InitializationRequestKt$Dsl$Companion)
+.class public final Lgatewayprotocol/v1/InitializationRequestKt$Dsl$Companion;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lgatewayprotocol/v1/InitializationRequestKt$Dsl;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\u0007\u0008\u0002\u00a2\u0006\u0002\u0010\u0002J\u0010\u0010\u0003\u001a\u00020\u00042\u0006\u0010\u0005\u001a\u00020\u0006H\u0001\u00a8\u0006\u0007"
+    }
+    d2 = {
+        "Lgatewayprotocol/v1/InitializationRequestKt$Dsl$Companion;",
+        "",
+        "()V",
+        "_create",
+        "Lgatewayprotocol/v1/InitializationRequestKt$Dsl;",
+        "builder",
+        "Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;",
+        "unity-ads_defaultRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 1
+
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lsc0;)V
+    .registers 2
+
+    .line 1
+    invoke-direct {p0}, Lgatewayprotocol/v1/InitializationRequestKt$Dsl$Companion;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic _create(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;)Lgatewayprotocol/v1/InitializationRequestKt$Dsl;
+    .registers 3
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance p0, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;
+
+    .line 5
+    .line 6
+    const/4 v0, 0x0
+
+    .line 7
+    invoke-direct {p0, p1, v0}, Lgatewayprotocol/v1/InitializationRequestKt$Dsl;-><init>(Lgatewayprotocol/v1/InitializationRequestOuterClass$InitializationRequest$Builder;Lsc0;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+###### Class gatewayprotocol.v1.InitializationRequestKt.Dsl.ExtrasProxy (gatewayprotocol.v1.InitializationRequestKt$Dsl$ExtrasProxy)
+.class public final Lgatewayprotocol/v1/InitializationRequestKt$Dsl$ExtrasProxy;
+.super Lcom/google/protobuf/kotlin/DslProxy;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lgatewayprotocol/v1/InitializationRequestKt$Dsl;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "ExtrasProxy"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0018\u00002\u00020\u0001B\u0007\u0008\u0002\u00a2\u0006\u0002\u0010\u0002\u00a8\u0006\u0003"
+    }
+    d2 = {
+        "Lgatewayprotocol/v1/InitializationRequestKt$Dsl$ExtrasProxy;",
+        "Lcom/google/protobuf/kotlin/DslProxy;",
+        "()V",
+        "unity-ads_defaultRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/protobuf/kotlin/DslProxy;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
